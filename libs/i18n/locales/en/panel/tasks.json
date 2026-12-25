@@ -1,0 +1,20 @@
+{
+  "title": "Tasks",
+  "create": "Create Task",
+  "edit": "Edit Task",
+  "delete": "Delete Task",
+  "assignTo": "Assign To",
+  "dueDate": "Due Date",
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "status": {
+    "todo": "To Do",
+    "inProgress": "In Progress",
+    "review": "In Review",
+    "done": "Done"
+  }
+}

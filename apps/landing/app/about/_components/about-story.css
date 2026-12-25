@@ -1,0 +1,21 @@
+@keyframes narbit-parallax {
+  from {
+    transform: translateX(calc(var(--narbit-travel, 700px) * -1));
+  }
+  to {
+    transform: translateX(var(--narbit-travel, 700px));
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .story-section {
+      view-timeline: --story block;
+    }
+    .story-narbit {
+      animation: narbit-parallax linear both;
+      animation-timeline: --story;
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}

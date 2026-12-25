@@ -1,0 +1,6 @@
+{
+  "title": "دسترسی غیرفعال است",
+  "description": "دسترسی به {{feature}} در حال حاضر امکان‌پذیر نیست.",
+  "genericFeatureName": "این بخش",
+  "backToDashboard": "بازگشت به داشبورد"
+}

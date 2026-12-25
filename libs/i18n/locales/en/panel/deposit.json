@@ -1,0 +1,96 @@
+{
+  "crypto": {
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "search": "Search...",
+    "searchClear": "Clear search",
+    "inactive": "Inactive",
+    "retry": "Retry",
+    "steps": {
+      "currency": {
+        "title": "Select deposit currency",
+        "description": "Choose the asset you want to receive."
+      },
+      "network": {
+        "title": "Select network",
+        "description": "Choose one of the networks below to receive funds."
+      },
+      "wallet_address": {
+        "title": "Crypto deposit",
+        "description": "Send the selected asset to the wallet below."
+      }
+    },
+    "currency": {
+      "label": "Currency",
+      "pickerTitle": "Select currency",
+      "empty": "No deposit currencies are available.",
+      "error": "Failed to load currencies.",
+      "loading": "Loading currencies..."
+    },
+    "network": {
+      "label": "Network",
+      "pickerTitle": "Select network",
+      "empty": "No networks are available for this currency.",
+      "error": "Failed to load networks.",
+      "loading": "Loading networks...",
+      "selectCurrencyFirst": "Select a currency first."
+    },
+    "address": {
+      "yourAddress": "Your wallet address",
+      "memoLabel": "Tag (Memo / Tag / Comment)",
+      "memoAlert": "Do not forget to enter the memo (Memo / Tag / Comment) when depositing.",
+      "depositTitle": "Deposit {{currency}}",
+      "depositInstruction": "Send {{currency}} on the {{network}} network to the address below.",
+      "share": "Share",
+      "loading": "Fetching deposit address...",
+      "error": "Failed to fetch deposit address.",
+      "empty": "No address available.",
+      "mobileTitle": "Deposit address",
+      "addressLabel": "Wallet address",
+      "memoCopyLabel": "Tag",
+      "shareMemoLine": "Tag: {{memo}}",
+      "instructionFallback": "Send your crypto to the address below on the selected network.",
+      "depositFallbackTitle": "Crypto deposit"
+    },
+    "copy": {
+      "success": "{{label}} copied.",
+      "unavailable": "Clipboard is unavailable in this browser.",
+      "failed": "Copy failed."
+    },
+    "tips": {
+      "title": "Important notes:",
+      "items": {
+        "networkMatch": "Make sure the source and destination networks match.",
+        "wrongAddress": "Assets sent to the wrong address cannot be recovered.",
+        "externalExchange": "Direct deposits from external exchanges may lead to account restrictions on those exchanges."
+      }
+    },
+    "tagTip": {
+      "title": "Important!",
+      "body1": "When depositing NOT on the TON network, a memo (Memo / Tag / Comment) is required in addition to the wallet address.",
+      "body2": "If you omit or enter the wrong memo, your assets will be lost and cannot be recovered. Never use Encrypt Comment in the source wallet.",
+      "gotIt": "Got it"
+    },
+    "profileUnavailable": "Your profile is unavailable. Please sign in again.",
+    "meta": {
+      "title": "Crypto deposit",
+      "description": "Get a deposit address for the network you choose."
+    },
+    "loadError": "The crypto deposit page failed to load.",
+    "deepLinkUnavailable": "The requested currency or network is unavailable; please choose again.",
+    "filters": {
+      "all": "All",
+      "popular": "Popular"
+    },
+    "networkLabels": {
+      "vm": {
+        "ETHEREUM": "Ethereum",
+        "BITCOIN": "Bitcoin",
+        "BSC": "BNB Smart Chain",
+        "TRON": "Tron"
+      },
+      "prefix": "{{name}} network"
+    }
+  }
+}

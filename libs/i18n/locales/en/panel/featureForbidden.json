@@ -1,0 +1,6 @@
+{
+  "title": "Access unavailable",
+  "description": "Access to {{feature}} is currently unavailable.",
+  "genericFeatureName": "this section",
+  "backToDashboard": "Back to dashboard"
+}

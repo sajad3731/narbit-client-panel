@@ -1,0 +1,23 @@
+{
+  "semi": true,
+  "trailingComma": "es5",
+  "singleQuote": false,
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "overrides": [
+    {
+      "files": "apps/panel/**",
+      "options": { "tailwindStylesheet": "./apps/panel/app/globals.css" }
+    },
+    {
+      "files": "apps/landing/**",
+      "options": { "tailwindStylesheet": "./apps/landing/app/globals.css" }
+    },
+    {
+      "files": "libs/uikit/**",
+      "options": { "tailwindStylesheet": "./libs/uikit/src/styles/globals.css" }
+    }
+  ]
+}

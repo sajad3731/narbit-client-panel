@@ -1,0 +1,111 @@
+/**
+ * Persian (Farsi) Font Configuration
+ * 
+ * This file can be used to load local Persian fonts in React SPAs.
+ * For Next.js apps, use next/font/google or next/font/local instead.
+ * 
+ * To use local fonts:
+ * 1. Download Vazirmatn from: https://github.com/rastikerdar/vazirmatn
+ * 2. Place font files in your app's public/fonts directory
+ * 3. Uncomment and update the @font-face declarations below
+ */
+
+/*
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+/* Persian font utilities */
+.vazir {
+  font-family: "Vazirmatn", "Tahoma", system-ui, sans-serif;
+}
+
+/* Persian text specific styles */
+:lang(fa) {
+  font-family: var(--font-vazir, "Vazirmatn", "Tahoma", sans-serif);
+  word-spacing: -0.5px;
+}
+
+/* Persian typography enhancements */
+:lang(fa) h1,
+:lang(fa) h2,
+:lang(fa) h3,
+:lang(fa) h4,
+:lang(fa) h5,
+:lang(fa) h6 {
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+:lang(fa) p {
+  line-height: 2;
+}

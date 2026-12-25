@@ -1,0 +1,69 @@
+{
+  "level1": {
+    "onboarding": {
+      "title": "Level 1 Verification",
+      "description": "Complete the information below to continue."
+    },
+    "info": {
+      "title": "Identity Information",
+      "nationalCode": "National ID Code",
+      "nationalCodePlaceholder": "10-digit national code",
+      "birthday": "Date of Birth",
+      "email": "Email",
+      "emailPlaceholder": "example@email.com",
+      "submit": "Submit & Continue",
+      "back": "Back"
+    },
+    "result": {
+      "title": "Under Review",
+      "successTitle": "Information submitted successfully",
+      "successDescription": "Your request is under review. You will be notified of the result."
+    }
+  },
+  "level2": {
+    "onboarding": {
+      "title": "Level 2 Verification",
+      "description": "Complete the following steps to verify your identity."
+    },
+    "postal": {
+      "title": "Postal Information",
+      "postalCode": "Postal Code",
+      "postalCodePlaceholder": "10-digit postal code",
+      "homePhone": "Home Phone",
+      "homePhonePlaceholder": "Home phone number",
+      "addressLabel": "Address",
+      "addressExtra": "Additional address details",
+      "addressExtraPlaceholder": "Additional address details (optional)",
+      "next": "Next Step",
+      "back": "Back"
+    },
+    "nationalCard": {
+      "title": "National ID Card Photo",
+      "subtitle": "Sample correct national ID card images",
+      "uploadArea": "Click here to upload or drag and drop file",
+      "chooseAgain": "Choose again",
+      "next": "Next Step",
+      "back": "Back"
+    },
+    "personalImage": {
+      "title": "Personal Photo",
+      "subtitle": "Image guide",
+      "guideTitle": "Image Guide",
+      "guideText1": "Please write the text clearly and legibly.",
+      "guideText2": "Take the photo without hat, glasses, and with appropriate attire.",
+      "guideText3": "The image should be in adequate and clear lighting.",
+      "guideText4": "Allowed formats: JPG, PNG, TIFF.",
+      "guideText5": "Maximum file size is 5 MB.",
+      "gotIt": "Got it",
+      "uploadArea": "Click here to upload or drag and drop file",
+      "chooseAgain": "Choose again",
+      "submit": "Submit",
+      "back": "Back"
+    },
+    "result": {
+      "title": "Under Review",
+      "successTitle": "Verification submitted successfully",
+      "successDescription": "Your documents are under review. You will be notified of the result."
+    }
+  }
+}

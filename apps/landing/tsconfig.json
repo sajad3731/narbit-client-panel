@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/lib/utils": ["../../libs/uikit/src/lib/utils"],
+      "@/*": ["./*"],
+      "@narbit/uikit": ["../../libs/uikit/src/index.ts"],
+      "@narbit/uikit/*": ["../../libs/uikit/src/*"],
+      "@narbit/data": ["../../libs/data/src"],
+      "@narbit/utils": ["../../libs/utils/src"],
+      "@narbit/i18n": ["../../libs/i18n/src"],
+      "@narbit/i18n/*": ["../../libs/i18n/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

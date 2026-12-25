@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../src/styles/globals.css";
+
+/* Mirrors the apps' globals.css base rule; without it Tailwind v4 borders fall back to currentColor */
+@layer base {
+  * {
+    @apply border-border;
+  }
+}

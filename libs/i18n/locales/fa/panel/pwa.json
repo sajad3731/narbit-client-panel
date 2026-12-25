@@ -1,0 +1,18 @@
+{
+  "updateAvailable": "نسخه جدید ناربیت آماده است",
+  "updateAction": "بروزرسانی",
+  "updateForceTitle": "بروزرسانی الزامی",
+  "updateForceDescription": "برای ادامه باید نسخه جدید را بارگذاری کنید.",
+  "updateForceAction": "بارگذاری مجدد",
+  "updateOptionalTitle": "نسخه جدید موجود است",
+  "updateOptionalAction": "بروزرسانی",
+  "dismiss": "بعداً",
+  "installTitle": "نصب اپلیکیشن ناربیت",
+  "installDescription": "ناربیت را روی صفحه اصلی خود نصب کنید تا سریع‌تر به آن دسترسی داشته باشید.",
+  "installAction": "نصب",
+  "installIosTitle": "افزودن به صفحه اصلی",
+  "installIosStep1": "روی دکمه اشتراک‌گذاری در نوار پایین سافاری بزنید.",
+  "installIosStep2": "گزینه «Add to Home Screen» را انتخاب کنید.",
+  "installIosStep3": "روی «Add» بزنید تا ناربیت به صفحه اصلی اضافه شود.",
+  "installIosDone": "متوجه شدم"
+}

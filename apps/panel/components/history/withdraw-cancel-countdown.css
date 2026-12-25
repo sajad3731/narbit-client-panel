@@ -1,0 +1,37 @@
+@keyframes withdraw-cancel-digit-roll {
+  from {
+    opacity: 0.25;
+    transform: translateY(-45%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.withdraw-cancel-digit {
+  position: relative;
+  display: inline-block;
+  height: 1.2em;
+  min-width: 1ch;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.withdraw-cancel-digit-value {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  will-change: transform, opacity;
+  animation: withdraw-cancel-digit-roll 220ms cubic-bezier(0.22, 1, 0.36, 1)
+    both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .withdraw-cancel-digit-value {
+    animation: none;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back, {{name}}!",
+  "overview": "Overview",
+  "recentActivity": "Recent Activity",
+  "stats": {
+    "totalUsers": "Total Users",
+    "activeProjects": "Active Projects",
+    "pendingTasks": "Pending Tasks",
+    "completedTasks": "Completed Tasks"
+  }
+}

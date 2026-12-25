@@ -1,0 +1,39 @@
+{
+  "title": "Sign Up",
+  "subtitle": "Create your Narbit account",
+  "phoneNumber": "Phone Number",
+  "phoneNumberPlaceholder": "09xxxxxxxx",
+  "phoneNumberError": "Please enter a valid phone number.",
+  "password": "Password",
+  "passwordPlaceholder": "Enter your password",
+  "passwordRequirements": {
+    "minLength": "At least 8 characters",
+    "hasUpperLower": "Contains at least one number and uppercase/lowercase letters",
+    "hasSpecial": "At least one special character (e.g., !@#$%?&*)"
+  },
+  "referralCode": {
+    "title": "Have a referral code? (Optional)",
+    "placeholder": "Enter referral code",
+    "invalid": "Invalid referral code.",
+    "invalidFormat": "Invalid referral code format.",
+    "notFound": "Referral code is not valid"
+  },
+  "terms": {
+    "accept": "I have read and understood and accept the terms and conditions.",
+    "link": "Terms and Conditions"
+  },
+  "submit": "Sign Up",
+  "submitting": "Signing up...",
+  "alreadyRegistered": "You have already registered with Narbit. Please log in using the link below.",
+  "loginLink": "Login",
+  "otpError": "The verification code entered is incorrect.",
+  "otpExpired": "The code entered has expired.",
+  "otpTitle": "Enter Verification Code",
+  "otpDescription": "We sent a 6-digit code to",
+  "otpExpiresIn": "Code expires in",
+  "resendOtp": "Resend Code",
+  "resendingOtp": "Sending...",
+  "resendIn": "Resend code in",
+  "editPhoneNumber": "Edit Phone Number",
+  "welcome": "Welcome"
+}

@@ -1,0 +1,1241 @@
+/* Gift card visual — see components/gift-card/gift-card-visual.tsx. Motion is decorative and slow;
+   everything stops under prefers-reduced-motion. */
+
+/* In the components layer so callers' Tailwind utilities (absolute, w-[42%],
+   size-6, …) win over these defaults; unlayered rules would beat them. */
+@layer components {
+  .gcv {
+    /* The face is Latin-only (brand, currency, amount); the panel's Persian-
+       digit font would render `$۱۰` on a USD card. */
+    font-family:
+      var(--font-inter, ui-sans-serif),
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+    container-type: inline-size;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    aspect-ratio: 1.6;
+    width: 100%;
+    border-radius: clamp(12px, 6cqw, 16px);
+    transition:
+      transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 300ms ease;
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.18) inset,
+      0 0 0 1px rgba(0, 0, 0, 0.06),
+      0 18px 36px -22px rgba(0, 0, 0, 0.55);
+  }
+
+  /* Badge size: square; callers size it with utilities. */
+  .gcv[data-size="sm"] {
+    width: auto;
+    aspect-ratio: 1;
+  }
+
+  /* ── Interactive: lift, brand glow, mouse-follow tilt ─────────────────────
+     "Active" below means: the card (or the link wrapping it) is hovered or
+     keyboard-focused, or `data-active` forces it (stories, demos). The
+     surface component writes --gcv-rx/ry (tilt), --gcv-px/py (parallax,
+     −0.5…0.5) and --gcv-mx/my (glare position) while the mouse moves. */
+  .gcv[data-interactive="true"] {
+    --gcv-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+    transform: perspective(900px) rotateX(var(--gcv-rx, 0deg))
+      rotateY(var(--gcv-ry, 0deg)) translateY(var(--gcv-lift, 0px));
+    transition:
+      transform 650ms var(--gcv-ease-out),
+      box-shadow 400ms ease;
+  }
+  /* Follow the pointer closely while it moves; settle slowly when it leaves. */
+  .gcv[data-interactive="true"][data-tilting="true"] {
+    transition:
+      transform 140ms ease-out,
+      box-shadow 400ms ease;
+  }
+  :is(
+    .gcv[data-interactive="true"]:hover,
+    a:hover > .gcv[data-interactive="true"],
+    a:focus-visible > .gcv[data-interactive="true"],
+    .gcv[data-interactive="true"][data-active="true"]
+  ) {
+    --gcv-lift: -5px;
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.22) inset,
+      0 0 0 1px rgba(0, 0, 0, 0.06),
+      0 28px 48px -20px var(--gcv-glow, rgba(0, 0, 0, 0.6));
+  }
+
+  /* Parallax: art drifts against the pointer, content with it. */
+  .gcv[data-interactive="true"] > .gcv-layer,
+  .gcv[data-interactive="true"] > .gcv-content {
+    transition: transform 650ms var(--gcv-ease-out);
+  }
+  .gcv[data-interactive="true"][data-tilting="true"] > .gcv-layer,
+  .gcv[data-interactive="true"][data-tilting="true"] > .gcv-content {
+    transition: transform 140ms ease-out;
+  }
+  .gcv[data-interactive="true"] > .gcv-layer {
+    transform: translate3d(
+      calc(var(--gcv-px, 0) * -12px),
+      calc(var(--gcv-py, 0) * -9px),
+      0
+    );
+  }
+  .gcv[data-interactive="true"] > .gcv-content {
+    transform: translate3d(
+      calc(var(--gcv-px, 0) * 5px),
+      calc(var(--gcv-py, 0) * 4px),
+      0
+    );
+  }
+
+  /* Glare that tracks the pointer. */
+  .gcv[data-interactive="true"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(
+      circle at var(--gcv-mx, 30%) var(--gcv-my, 0%),
+      rgba(255, 255, 255, 0.55),
+      rgba(255, 255, 255, 0) 55%
+    );
+    mix-blend-mode: overlay;
+    opacity: 0;
+    transition: opacity 400ms ease;
+  }
+  :is(
+    .gcv[data-interactive="true"]:hover,
+    a:hover > .gcv[data-interactive="true"],
+    a:focus-visible > .gcv[data-interactive="true"],
+    .gcv[data-interactive="true"][data-active="true"]
+  )::before {
+    opacity: 1;
+  }
+
+  /* Sheen sweep: on hover for tiles, on a slow loop for the hero card. */
+  .gcv::after {
+    content: "";
+    position: absolute;
+    inset: -20% auto -20% -60%;
+    width: 45%;
+    z-index: 3;
+    background: linear-gradient(
+      100deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.28) 50%,
+      transparent 100%
+    );
+    transform: translateX(-120%) skewX(-18deg);
+    pointer-events: none;
+  }
+  .gcv[data-interactive="true"]:hover::after,
+  a:hover > .gcv[data-interactive="true"]::after,
+  a:focus-visible > .gcv[data-interactive="true"]::after,
+  .gcv[data-interactive="true"][data-active="true"]::after {
+    animation: gcv-sheen 900ms ease forwards;
+  }
+  .gcv[data-hero="true"]::after {
+    animation:
+      gcv-sheen 1100ms ease 400ms 1 forwards,
+      gcv-sheen-loop 7s ease 2s infinite;
+  }
+  @keyframes gcv-sheen {
+    to {
+      transform: translateX(420%) skewX(-18deg);
+    }
+  }
+  @keyframes gcv-sheen-loop {
+    0%,
+    80% {
+      transform: translateX(-120%) skewX(-18deg);
+    }
+    100% {
+      transform: translateX(420%) skewX(-18deg);
+    }
+  }
+
+  .gcv-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  /* Replaced elements don't stretch from `inset`; size SVG layers explicitly. */
+  svg.gcv-layer {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Content type scales with the card width (container units). */
+  .gcv-amount {
+    font-size: max(15px, 11cqw);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+  .gcv-amount[data-size="sm"] {
+    font-size: max(12px, 8cqw);
+  }
+  .gcv-wordmark {
+    font-size: max(11px, 5.4cqw);
+    line-height: 1.1;
+  }
+  .gcv-caption {
+    font-size: max(9px, 3.4cqw);
+  }
+  .gcv-logo {
+    width: max(18px, 12cqw);
+    height: max(18px, 12cqw);
+  }
+  .gcv-flag {
+    font-size: max(9px, 3.6cqw);
+  }
+  /* Flag artwork in place of the emoji: a round flag one line tall. */
+  .gcv-flag-art {
+    width: 1.15em;
+    height: 1.15em;
+    border-radius: 999px;
+    object-fit: cover;
+  }
+
+  /* Latin digits for money and order numbers outside the card face: the
+     panel's Persian-digit font would redraw `25.75` as `۲۵.۷۵`. */
+  .gc-latin {
+    font-family:
+      var(--font-inter, ui-sans-serif),
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Amount swap pop when the selected value changes. */
+  @keyframes gcv-pop {
+    from {
+      opacity: 0;
+      transform: translateY(6px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .gcv-pop {
+    animation: gcv-pop 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  /* ── Pattern motion ─────────────────────────────────────────────────────── */
+  @keyframes gcv-drift {
+    0%,
+    100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate(3%, -4%) rotate(6deg);
+    }
+  }
+  @keyframes gcv-float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6%);
+    }
+  }
+  @keyframes gcv-pulse {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes gcv-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes gcv-dash {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes gcv-hue {
+    to {
+      filter: hue-rotate(360deg);
+    }
+  }
+  @keyframes gcv-slide {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(-6%);
+    }
+  }
+
+  .gcv-drift {
+    animation: gcv-drift 14s ease-in-out infinite;
+    transform-origin: center;
+  }
+  .gcv-drift-slow {
+    animation: gcv-drift 22s ease-in-out infinite reverse;
+    transform-origin: center;
+  }
+  .gcv-float {
+    animation: gcv-float 6s ease-in-out infinite;
+  }
+  .gcv-pulse {
+    animation: gcv-pulse 3.2s ease-in-out infinite;
+  }
+  .gcv-spin {
+    animation: gcv-spin 40s linear infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+  }
+  .gcv-dash {
+    stroke-dasharray: 220;
+    stroke-dashoffset: 220;
+    animation: gcv-dash 3.5s ease-out 300ms forwards;
+  }
+  .gcv-hue {
+    animation: gcv-hue 12s linear infinite;
+  }
+  .gcv-slide {
+    animation: gcv-slide 9s ease-in-out infinite;
+  }
+
+  /* Grids stay calm (and cheap): tile patterns only move while hovered; the
+     hero card on the brand page animates continuously. */
+  .gcv[data-size="sm"] .gcv-layer * {
+    animation: none !important;
+  }
+  .gcv[data-size="md"] .gcv-layer * {
+    animation-play-state: paused;
+  }
+  .gcv[data-size="md"]:hover .gcv-layer *,
+  a:hover > .gcv[data-size="md"] .gcv-layer *,
+  a:focus-visible > .gcv[data-size="md"] .gcv-layer *,
+  .gcv[data-size="md"][data-active="true"] .gcv-layer * {
+    animation-play-state: running;
+  }
+
+  /* ── Brand hover signatures ───────────────────────────────────────────────
+     Each brand's hover-only art (`gcv-fx*`, see PatternLayer) is hidden at
+     rest and choreographed in when the card is active. Every rule below is
+     keyed to ACTIVE, spelled out as:
+       :is(.gcv[data-interactive="true"]:hover, .gcv[data-hero="true"]:hover,
+           a:hover > .gcv, a:focus-visible > .gcv, .gcv[data-active="true"])
+     Transitions (not keyframes) handle reveals, so leaving reverses them. */
+  .gcv {
+    --gcv-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --gcv-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .gcv-fx,
+  .gcv-base-out {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition:
+      opacity 320ms ease,
+      transform 650ms var(--gcv-spring);
+  }
+  .gcv-fx {
+    opacity: 0;
+  }
+  .gcv[data-size="sm"] .gcv-fx {
+    display: none;
+  }
+  .gcv-fx-pop {
+    transform: scale(0.2) rotate(-70deg);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-fx {
+    opacity: 1;
+    transition-delay: var(--d, 0ms);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-fx-pop {
+    transform: none;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-base-out {
+    opacity: 0;
+  }
+  .gcv:not([data-size="sm"]) .gcv-logo,
+  .gcv:not([data-size="sm"]) .gcv-wordmark {
+    transition:
+      transform 600ms var(--gcv-spring),
+      filter 500ms ease,
+      letter-spacing 600ms var(--gcv-out),
+      text-shadow 500ms ease;
+  }
+
+  /* PlayStation — shapes pop back in colour over a blue light burst. */
+  .gcv-ps-burst {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      60% 85% at 82% 58%,
+      rgba(140, 200, 255, 0.55),
+      transparent 70%
+    );
+    transform: scale(0.7);
+    transform-box: border-box;
+    transition:
+      opacity 500ms ease,
+      transform 900ms var(--gcv-out);
+  }
+  .gcv-ps-bob {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: gcv-float 3.6s ease-in-out infinite;
+    animation-delay: var(--d, 0ms);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ps-burst {
+    transform: none;
+  }
+
+  /* Steam — streaks speed up, the vent puffs, the valve turns. */
+  .gcv-steam-vent {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .gcv-steam-puff {
+    position: absolute;
+    bottom: -20%;
+    aspect-ratio: 1;
+    border-radius: 9999px;
+    background: radial-gradient(
+      circle,
+      rgba(199, 213, 224, 0.5) 0%,
+      rgba(199, 213, 224, 0) 68%
+    );
+    animation: gcv-rise 2.75s ease-out infinite;
+  }
+  @keyframes gcv-rise {
+    0% {
+      transform: translateY(0) scale(0.5);
+      opacity: 0;
+    }
+    25% {
+      opacity: 0.9;
+    }
+    100% {
+      transform: translateY(-190%) scale(1.6);
+      opacity: 0;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-steam-streak {
+    animation-duration: 2.4s;
+  }
+  .gcv[data-brand="steam"] .gcv-logo {
+    transition: transform 1200ms var(--gcv-out);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="steam"]
+    .gcv-logo {
+    transform: rotate(-360deg);
+  }
+
+  /* Xbox — power on: a bright core, boot rings, the wordmark opens up. */
+  .gcv[data-brand="xbox"] .gcv-wordmark {
+    letter-spacing: 0.18em;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="xbox"]
+    .gcv-wordmark {
+    letter-spacing: 0.3em;
+    text-shadow: 0 0 14px rgba(186, 255, 186, 0.85);
+  }
+  .gcv-xbox-boot {
+    position: absolute;
+    left: 63%;
+    top: 22.8%;
+    width: 34%;
+    aspect-ratio: 1;
+  }
+  .gcv-xbox-core {
+    position: absolute;
+    inset: 26%;
+    border-radius: 9999px;
+    background: radial-gradient(
+      circle,
+      #ffffff 0%,
+      #9dff9d 32%,
+      rgba(16, 124, 16, 0) 70%
+    );
+    transform: scale(0.4);
+    transition: transform 800ms var(--gcv-spring);
+  }
+  .gcv-xbox-ripple {
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    border: 2px solid rgba(186, 255, 186, 0.8);
+    animation: gcv-ripple 2.1s var(--gcv-out) infinite;
+  }
+  @keyframes gcv-ripple {
+    from {
+      transform: scale(0.25);
+      opacity: 1;
+    }
+    to {
+      transform: scale(2.1);
+      opacity: 0;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-xbox-core {
+    transform: none;
+  }
+
+  /* Apple — the colour field blooms; a holographic foil follows the mouse. */
+  .gcv-apple-blob {
+    transition: transform 1000ms var(--gcv-out);
+  }
+  .gcv-apple-blob2 {
+    position: absolute;
+    left: -22%;
+    bottom: -55%;
+    width: 70%;
+    aspect-ratio: 1;
+    border-radius: 9999px;
+    background: conic-gradient(
+      from 210deg,
+      #6bc7ff,
+      #a76bff,
+      #ff6ec7,
+      #ffb86b,
+      #6bc7ff
+    );
+    filter: blur(26px);
+    transform: scale(0.6);
+    transition:
+      opacity 600ms ease,
+      transform 1100ms var(--gcv-out);
+  }
+  .gcv-holo {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      115deg,
+      transparent 22%,
+      rgba(255, 120, 200, 0.3) 36%,
+      rgba(255, 214, 107, 0.3) 45%,
+      rgba(107, 255, 184, 0.3) 54%,
+      rgba(107, 199, 255, 0.32) 63%,
+      transparent 78%
+    );
+    background-size: 240% 240%;
+    background-position: var(--gcv-mx, 35%) var(--gcv-my, 35%);
+    mix-blend-mode: multiply;
+    transition:
+      opacity 400ms ease,
+      background-position 200ms ease-out;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-apple-blob {
+    transform: scale(1.35) translate(-6%, 6%);
+    animation-duration: 4s;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-apple-blob2 {
+    transform: none;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="apple"]
+    .gcv-logo {
+    transform: translateY(-1px) scale(1.1);
+  }
+
+  /* Amazon — the smile redraws a→z, the arrow snaps on, a parcel drops in. */
+  .gcv-amz-smile {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 0;
+  }
+  .gcv-amz-tip {
+    transform-box: fill-box;
+    transform-origin: 30% 30%;
+  }
+  @keyframes gcv-amz-draw {
+    from {
+      stroke-dashoffset: 100;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes gcv-amz-tip {
+    0%,
+    68% {
+      transform: scale(0);
+    }
+    84% {
+      transform: scale(1.35);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes gcv-drop {
+    0% {
+      transform: translateY(-46px) rotate(-14deg);
+    }
+    55% {
+      transform: translateY(0) rotate(4deg);
+    }
+    72% {
+      transform: translateY(-5px) rotate(-2deg);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-amz-smile {
+    animation: gcv-amz-draw 900ms var(--gcv-out) both;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-amz-tip {
+    animation: gcv-amz-tip 1100ms var(--gcv-out) both;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-amz-parcel {
+    animation: gcv-drop 850ms var(--gcv-out) 120ms both;
+  }
+
+  /* Google Play — the mark's pieces spring apart, confetti pops around it. */
+  .gcv-gp-play,
+  .gcv-gp-g,
+  .gcv-gp-r,
+  .gcv-gp-y {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 650ms var(--gcv-spring);
+  }
+  .gcv-gp-aura {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(
+        circle at 70% 28%,
+        rgba(0, 160, 255, 0.32),
+        transparent 38%
+      ),
+      radial-gradient(
+        circle at 90% 58%,
+        rgba(255, 212, 0, 0.32),
+        transparent 34%
+      ),
+      radial-gradient(
+        circle at 72% 80%,
+        rgba(255, 58, 68, 0.26),
+        transparent 36%
+      ),
+      radial-gradient(
+        circle at 58% 52%,
+        rgba(0, 210, 106, 0.26),
+        transparent 38%
+      );
+    filter: blur(8px);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-gp-play {
+    transform: scale(1.14) rotate(-6deg);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-gp-g {
+    transform: translate(-2.5px, -2.5px);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-gp-r {
+    transform: translate(-2.5px, 2.5px);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-gp-y {
+    transform: translate(3.5px, 0);
+  }
+
+  /* OpenAI — the bloom turns and lights up; an aurora and an orbit wake. */
+  .gcv-ai-bloom {
+    stroke: rgba(255, 255, 255, 0.3);
+    transform-box: fill-box;
+    transform-origin: center;
+    transition:
+      transform 1400ms var(--gcv-out),
+      stroke 600ms ease;
+  }
+  .gcv-ai-spin {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: gcv-spin 24s linear infinite;
+  }
+  .gcv-ai-orbit {
+    animation: gcv-spin 3.2s linear infinite;
+  }
+  .gcv-ai-glow {
+    position: absolute;
+    inset: 0;
+  }
+  .gcv-ai-aurora {
+    position: absolute;
+    left: 52%;
+    top: -32%;
+    width: 62%;
+    aspect-ratio: 1;
+    border-radius: 9999px;
+    background: conic-gradient(from 0deg, #10a37f, #3b82f6, #a855f7, #10a37f);
+    filter: blur(28px);
+    opacity: 0.55;
+    animation: gcv-spin 8s linear infinite;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ai-bloom {
+    transform: rotate(60deg) scale(1.08);
+    stroke: #4fe3bd;
+  }
+  .gcv[data-brand="openai"] .gcv-ai-core {
+    transform: scale(0);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ai-core {
+    transform: none;
+  }
+
+  /* Fortnite — lightning flashes and the storm circle closes in. */
+  .gcv-fn-tint {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      circle at 81% 47%,
+      transparent 24%,
+      rgba(170, 70, 255, 0.45) 62%,
+      rgba(90, 20, 180, 0.65) 100%
+    );
+  }
+  .gcv-fn-flash {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: radial-gradient(
+      circle at 80% 45%,
+      rgba(255, 250, 200, 0.85),
+      rgba(255, 255, 255, 0) 60%
+    );
+  }
+  @keyframes gcv-fn-close {
+    from {
+      transform: scale(2.8);
+      opacity: 0;
+    }
+    30% {
+      opacity: 1;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  @keyframes gcv-flash {
+    0% {
+      opacity: 0;
+    }
+    15% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes gcv-flicker {
+    0%,
+    12%,
+    60%,
+    64%,
+    100% {
+      opacity: 1;
+    }
+    3% {
+      opacity: 0.35;
+    }
+    7% {
+      opacity: 0.9;
+    }
+    9% {
+      opacity: 0.5;
+    }
+    62% {
+      opacity: 0.6;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-fn-storm {
+    animation:
+      gcv-fn-close 1300ms var(--gcv-out) both,
+      gcv-spin 14s linear 1300ms infinite;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-fn-bolt {
+    animation:
+      gcv-float 6s ease-in-out infinite,
+      gcv-flicker 2.2s linear infinite;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-fn-flash {
+    animation: gcv-flash 600ms ease-out both;
+  }
+
+  /* Twitch — goes LIVE, chat scrolls, the glitch logo jitters. */
+  .gcv-tw-msg {
+    opacity: 0;
+    animation: gcv-tw-chat 3s var(--gcv-out) infinite;
+  }
+  .gcv-tw-dot {
+    animation: gcv-pulse 1s ease-in-out infinite;
+  }
+  @keyframes gcv-tw-chat {
+    0% {
+      transform: translateY(96px);
+      opacity: 0;
+    }
+    15%,
+    70% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(40px);
+      opacity: 0;
+    }
+  }
+  @keyframes gcv-glitch {
+    0%,
+    16%,
+    55%,
+    100% {
+      transform: none;
+      filter: none;
+    }
+    8% {
+      transform: translate(-1.5px, 0.5px) skewX(-6deg);
+      filter: drop-shadow(2px 0 0 #00f0ff) drop-shadow(-2px 0 0 #ff2bd6);
+    }
+    12% {
+      transform: translate(1px, -0.5px);
+      filter: drop-shadow(-2px 0 0 #00f0ff) drop-shadow(2px 0 0 #ff2bd6);
+    }
+    52% {
+      transform: translate(1px, 0);
+      filter: drop-shadow(1.5px 0 0 #00f0ff);
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="twitch"]
+    .gcv-logo {
+    animation: gcv-glitch 1.6s steps(1, end) infinite;
+  }
+
+  /* Nintendo — the console snaps together and its screen lights up. */
+  .gcv-ns-con-l {
+    transform: translateX(-28px) rotate(-8deg);
+  }
+  .gcv-ns-con-r {
+    transform: translateX(28px) rotate(8deg);
+  }
+  .gcv-ns-screen {
+    transform: scale(0.7);
+  }
+  .gcv-ns-light {
+    opacity: 0;
+    transition: opacity 400ms ease;
+  }
+  .gcv-ns-console {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  @keyframes gcv-click {
+    0%,
+    100% {
+      transform: none;
+    }
+    40% {
+      transform: scale(0.94);
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    :is(.gcv-ns-con-l, .gcv-ns-con-r, .gcv-ns-screen) {
+    transform: none;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ns-light {
+    opacity: 0.96;
+    transition-delay: 520ms;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ns-console {
+    animation: gcv-click 340ms ease-out 460ms both;
+  }
+
+  /* Netflix — the ribbon gives way to the intro's light bars; the N glows. */
+  .gcv[data-brand="netflix"] .gcv-logo {
+    color: #e50914;
+  }
+  .gcv-nf-ribbon {
+    opacity: 0.9;
+    transition: opacity 400ms ease;
+  }
+  .gcv-nf-bar {
+    transform: scaleY(0);
+    transform-origin: top;
+    transition:
+      opacity 300ms ease,
+      transform 550ms var(--gcv-out);
+  }
+  .gcv-nf-bar:nth-child(even) {
+    transform-origin: bottom;
+  }
+  @keyframes gcv-nf-shimmer {
+    0%,
+    100% {
+      opacity: 0.9;
+    }
+    50% {
+      opacity: 0.4;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-nf-ribbon {
+    opacity: 0.2;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-nf-bar {
+    transform: none;
+    animation: gcv-nf-shimmer 1.8s ease-in-out infinite;
+    animation-delay: var(--d, 0ms);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="netflix"]
+    .gcv-logo {
+    transform: scale(1.14);
+    filter: drop-shadow(0 0 8px rgba(229, 9, 20, 0.9));
+  }
+
+  /* EA — stripes lunge forward, speed lines rush past. */
+  .gcv-ea-bar {
+    transition: transform 600ms var(--gcv-spring);
+  }
+  .gcv-ea-rush {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .gcv-ea-line {
+    position: absolute;
+    right: 0;
+    height: 1.5px;
+    border-radius: 2px;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0),
+      rgba(255, 255, 255, 0.75)
+    );
+    animation: gcv-ea-rush 900ms linear infinite;
+  }
+  .gcv-ea-glow {
+    position: absolute;
+    right: -12%;
+    top: 15%;
+    width: 64%;
+    height: 70%;
+    background: radial-gradient(
+      closest-side,
+      rgba(255, 71, 71, 0.45),
+      transparent
+    );
+    filter: blur(10px);
+  }
+  @keyframes gcv-ea-rush {
+    from {
+      transform: translateX(110%);
+    }
+    to {
+      transform: translateX(-320%);
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-ea-bar {
+    transform: translateX(-8px);
+    transition-delay: var(--d, 0ms);
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )[data-brand="ea-games"]
+    .gcv-logo {
+    transform: scale(1.12) translateX(4%);
+  }
+
+  /* PUBG Mobile — hazard tape rolls; a scope swings in and locks on. */
+  .gcv-pubg-scope {
+    transform: scale(1.8) rotate(-90deg);
+    transition:
+      opacity 300ms ease,
+      transform 750ms var(--gcv-out);
+  }
+  .gcv-pubg-brackets {
+    transform: scale(1.5);
+  }
+  @keyframes gcv-tape {
+    to {
+      background-position: 40px 0;
+    }
+  }
+  @keyframes gcv-blink {
+    50% {
+      opacity: 0.15;
+    }
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-pubg-tape {
+    animation: gcv-tape 900ms linear infinite;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    :is(.gcv-pubg-scope, .gcv-pubg-brackets) {
+    transform: none;
+  }
+  :is(
+      .gcv[data-interactive="true"]:hover,
+      .gcv[data-hero="true"]:hover,
+      a:hover > .gcv,
+      a:focus-visible > .gcv,
+      .gcv[data-active="true"]
+    )
+    .gcv-pubg-dot {
+    animation: gcv-blink 900ms steps(1, end) 700ms infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gcv,
+    .gcv::before,
+    .gcv::after,
+    .gcv * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+/* Unlayered on purpose: `BrandLogo` sizes itself with a utility (`size-6`),
+   and utilities outrank the components layer above. The badge mark is 20px at
+   the default 44px and grows with a larger badge. */
+.gcv-badge-logo {
+  width: 45%;
+  height: 45%;
+}

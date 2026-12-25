@@ -1,0 +1,232 @@
+{
+  "name": "@narbit/data",
+  "version": "0.0.0",
+  "private": true,
+  "sideEffects": false,
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./model": {
+      "types": "./src/model.ts",
+      "default": "./src/model.ts"
+    },
+    "./common": {
+      "types": "./src/common.ts",
+      "default": "./src/common.ts"
+    },
+    "./fetchers": {
+      "types": "./src/fetchers.ts",
+      "default": "./src/fetchers.ts"
+    },
+    "./fetchers/announcement": {
+      "types": "./src/generated/fetchers/announcement/announcement.ts",
+      "default": "./src/generated/fetchers/announcement/announcement.ts"
+    },
+    "./fetchers/authentication": {
+      "types": "./src/generated/fetchers/authentication/authentication.ts",
+      "default": "./src/generated/fetchers/authentication/authentication.ts"
+    },
+    "./fetchers/config": {
+      "types": "./src/generated/fetchers/config/config.ts",
+      "default": "./src/generated/fetchers/config/config.ts"
+    },
+    "./fetchers/content": {
+      "types": "./src/generated/fetchers/content/content.ts",
+      "default": "./src/generated/fetchers/content/content.ts"
+    },
+    "./fetchers/fiat": {
+      "types": "./src/generated/fetchers/fiat/fiat.ts",
+      "default": "./src/generated/fetchers/fiat/fiat.ts"
+    },
+    "./fetchers/kyc": {
+      "types": "./src/generated/fetchers/kyc/kyc.ts",
+      "default": "./src/generated/fetchers/kyc/kyc.ts"
+    },
+    "./fetchers/ledger": {
+      "types": "./src/generated/fetchers/ledger/ledger.ts",
+      "default": "./src/generated/fetchers/ledger/ledger.ts"
+    },
+    "./fetchers/notification": {
+      "types": "./src/generated/fetchers/notification/notification.ts",
+      "default": "./src/generated/fetchers/notification/notification.ts"
+    },
+    "./fetchers/otc": {
+      "types": "./src/generated/fetchers/otc/otc.ts",
+      "default": "./src/generated/fetchers/otc/otc.ts"
+    },
+    "./fetchers/prices": {
+      "types": "./src/generated/fetchers/prices/prices.ts",
+      "default": "./src/generated/fetchers/prices/prices.ts"
+    },
+    "./fetchers/profile": {
+      "types": "./src/generated/fetchers/profile/profile.ts",
+      "default": "./src/generated/fetchers/profile/profile.ts"
+    },
+    "./fetchers/referral": {
+      "types": "./src/generated/fetchers/referral/referral.ts",
+      "default": "./src/generated/fetchers/referral/referral.ts"
+    },
+    "./fetchers/ui-elements": {
+      "types": "./src/generated/fetchers/ui-elements/ui-elements.ts",
+      "default": "./src/generated/fetchers/ui-elements/ui-elements.ts"
+    },
+    "./fetchers/user": {
+      "types": "./src/generated/fetchers/user/user.ts",
+      "default": "./src/generated/fetchers/user/user.ts"
+    },
+    "./fetchers/wallet": {
+      "types": "./src/generated/fetchers/wallet/wallet.ts",
+      "default": "./src/generated/fetchers/wallet/wallet.ts"
+    },
+    "./fetchers/crypto": {
+      "types": "./src/generated/fetchers/crypto/crypto.ts",
+      "default": "./src/generated/fetchers/crypto/crypto.ts"
+    },
+    "./fetchers/b2b": {
+      "types": "./src/generated/fetchers/b2b/b2b.ts",
+      "default": "./src/generated/fetchers/b2b/b2b.ts"
+    },
+    "./fetchers/marketing": {
+      "types": "./src/generated/fetchers/marketing/marketing.ts",
+      "default": "./src/generated/fetchers/marketing/marketing.ts"
+    },
+    "./fetchers/card-service": {
+      "types": "./src/generated/fetchers/card-service/card-service.ts",
+      "default": "./src/generated/fetchers/card-service/card-service.ts"
+    },
+    "./fetchers/report": {
+      "types": "./src/generated/fetchers/report/report.ts",
+      "default": "./src/generated/fetchers/report/report.ts"
+    },
+    "./hooks": {
+      "types": "./src/hooks.ts",
+      "default": "./src/hooks.ts"
+    },
+    "./card": {
+      "types": "./src/card/index.ts",
+      "default": "./src/card/index.ts"
+    },
+    "./gift-card": {
+      "types": "./src/gift-card/index.ts",
+      "default": "./src/gift-card/index.ts"
+    },
+    "./hooks/wallet": {
+      "types": "./src/generated/hooks/wallet/wallet.ts",
+      "default": "./src/generated/hooks/wallet/wallet.ts"
+    },
+    "./hooks/crypto": {
+      "types": "./src/generated/hooks/crypto/crypto.ts",
+      "default": "./src/generated/hooks/crypto/crypto.ts"
+    },
+    "./hooks/announcement": {
+      "types": "./src/generated/hooks/announcement/announcement.ts",
+      "default": "./src/generated/hooks/announcement/announcement.ts"
+    },
+    "./hooks/authentication": {
+      "types": "./src/generated/hooks/authentication/authentication.ts",
+      "default": "./src/generated/hooks/authentication/authentication.ts"
+    },
+    "./hooks/config": {
+      "types": "./src/generated/hooks/config/config.ts",
+      "default": "./src/generated/hooks/config/config.ts"
+    },
+    "./hooks/content": {
+      "types": "./src/generated/hooks/content/content.ts",
+      "default": "./src/generated/hooks/content/content.ts"
+    },
+    "./hooks/fiat": {
+      "types": "./src/generated/hooks/fiat/fiat.ts",
+      "default": "./src/generated/hooks/fiat/fiat.ts"
+    },
+    "./hooks/kyc": {
+      "types": "./src/generated/hooks/kyc/kyc.ts",
+      "default": "./src/generated/hooks/kyc/kyc.ts"
+    },
+    "./hooks/ledger": {
+      "types": "./src/generated/hooks/ledger/ledger.ts",
+      "default": "./src/generated/hooks/ledger/ledger.ts"
+    },
+    "./hooks/notification": {
+      "types": "./src/generated/hooks/notification/notification.ts",
+      "default": "./src/generated/hooks/notification/notification.ts"
+    },
+    "./hooks/otc": {
+      "types": "./src/generated/hooks/otc/otc.ts",
+      "default": "./src/generated/hooks/otc/otc.ts"
+    },
+    "./hooks/prices": {
+      "types": "./src/generated/hooks/prices/prices.ts",
+      "default": "./src/generated/hooks/prices/prices.ts"
+    },
+    "./hooks/profile": {
+      "types": "./src/generated/hooks/profile/profile.ts",
+      "default": "./src/generated/hooks/profile/profile.ts"
+    },
+    "./hooks/referral": {
+      "types": "./src/generated/hooks/referral/referral.ts",
+      "default": "./src/generated/hooks/referral/referral.ts"
+    },
+    "./hooks/ui-elements": {
+      "types": "./src/generated/hooks/ui-elements/ui-elements.ts",
+      "default": "./src/generated/hooks/ui-elements/ui-elements.ts"
+    },
+    "./hooks/user": {
+      "types": "./src/generated/hooks/user/user.ts",
+      "default": "./src/generated/hooks/user/user.ts"
+    },
+    "./hooks/b2b": {
+      "types": "./src/generated/hooks/b2b/b2b.ts",
+      "default": "./src/generated/hooks/b2b/b2b.ts"
+    },
+    "./hooks/marketing": {
+      "types": "./src/generated/hooks/marketing/marketing.ts",
+      "default": "./src/generated/hooks/marketing/marketing.ts"
+    },
+    "./hooks/card-service": {
+      "types": "./src/generated/hooks/card-service/card-service.ts",
+      "default": "./src/generated/hooks/card-service/card-service.ts"
+    },
+    "./hooks/report": {
+      "types": "./src/generated/hooks/report/report.ts",
+      "default": "./src/generated/hooks/report/report.ts"
+    },
+    "./demo": {
+      "types": "./src/demo/index.ts",
+      "default": "./src/demo/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "type-check": "tsc --noEmit",
+    "generate": "orval && node ./scripts/patch-binary-uploads.mjs && node ./scripts/write-generated-barrels.mjs",
+    "lint": "eslint . --max-warnings=0"
+  },
+  "dependencies": {
+    "@narbit/utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": ">=4.0.0",
+    "react": ">=18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-query": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@narbit/eslint-config": "workspace:*",
+    "@types/node": "^20.11.0",
+    "eslint": "^9.0.0",
+    "orval": "^7.3.0",
+    "typescript": "^5.3.3"
+  }
+}

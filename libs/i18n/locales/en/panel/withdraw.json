@@ -1,0 +1,182 @@
+{
+  "crypto": {
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "search": "Search...",
+    "searchClear": "Clear search",
+    "inactive": "Inactive",
+    "popular": "Popular",
+    "retry": "Retry",
+    "insufficientBalance": "Insufficient balance",
+    "steps": {
+      "zero": {
+        "title": "Select asset",
+        "description": ""
+      },
+      "currency": {
+        "title": "Select asset",
+        "description": "Choose the asset you want to withdraw."
+      },
+      "network": {
+        "title": "Select network",
+        "description": "Choose one of the networks below to withdraw."
+      },
+      "withdraw_detail": {
+        "title": "Withdraw details",
+        "description": "Enter the amount and destination wallet address."
+      }
+    },
+    "currency": {
+      "label": "Asset",
+      "pickerTitle": "Select asset",
+      "empty": "No assets available for withdraw.",
+      "error": "Failed to load withdraw currencies.",
+      "loading": "Loading currencies..."
+    },
+    "network": {
+      "label": "Network",
+      "pickerTitle": "Select network",
+      "empty": "No networks available for this asset.",
+      "error": "Failed to load networks.",
+      "loading": "Loading networks...",
+      "minWithdraw": "Minimum withdraw {{amount}} {{currency}}",
+      "fee": "Fee: {{amount}} {{currency}}"
+    },
+    "detail": {
+      "amountLabel": "Amount",
+      "balanceLabel": "Balance",
+      "destinationLabel": "Destination address",
+      "destinationPlaceholder": "Enter destination wallet...",
+      "destinationRequired": "Enter the destination wallet address.",
+      "destinationInvalid": "Destination wallet address is invalid.",
+      "memoRequired": "Enter the tag (Memo / Tag / Comment).",
+      "memoLabel": "Tag (Memo / Tag / Comment)",
+      "memoPlaceholder": "Enter tag...",
+      "memoAlert": "If the destination wallet requires a tag (Memo / Tag / Comment), enter it.",
+      "dailyLimitAlert": "The amount exceeds your remaining daily withdraw limit.",
+      "feeLabel": "Fee",
+      "finalAmountLabel": "Final amount",
+      "dailyCapLabel": "Today's limit",
+      "requestCta": "Request withdraw",
+      "minPlaceholder": "Min {{amount}}",
+      "percentSign": "%"
+    },
+    "confirm": {
+      "title": "Confirm withdraw",
+      "currency": "Asset",
+      "destination": "Destination address",
+      "network": "Network",
+      "amount": "Withdraw amount",
+      "fee": "Fee",
+      "finalAmount": "Final amount",
+      "confirmCta": "Confirm",
+      "backCta": "Back",
+      "requestError": "Withdraw request failed."
+    },
+    "otp": {
+      "title": "Confirm phone number",
+      "label": "One-time verification code",
+      "hint": "Enter the code sent to {{phone}}.",
+      "resend": "Resend code",
+      "submit": "Submit",
+      "confirmError": "Withdraw confirmation failed.",
+      "expired": "The verification code has expired. Please request a new one.",
+      "resendCountdown": "Resend code ({{seconds}})"
+    },
+    "tips": {
+      "title": "Important notes:",
+      "modalTitle": "Important notes",
+      "items": {
+        "networkMatch": "Make sure the source and destination networks match.",
+        "wrongAddress": "Assets sent to the wrong address cannot be recovered.",
+        "externalExchange": "Withdrawing directly to external exchanges may lock your account there.",
+        "timing": "Withdraw timing depends on network congestion and may take up to 3 hours.",
+        "fee": "The withdraw fee covers blockchain network transfer costs and varies by network."
+      },
+      "gotIt": "Got it",
+      "modalItems": {
+        "networkMatch": "Make sure the source and destination networks match.",
+        "wrongAddress": "Assets sent to a wrong address cannot be recovered.",
+        "externalExchangeFrom": "Depositing directly from an external exchange may get your account there blocked."
+      }
+    },
+    "profileUnavailable": "Your profile is unavailable. Please sign in again.",
+    "meta": {
+      "title": "Crypto withdraw",
+      "description": "Withdraw crypto to a destination wallet address."
+    },
+    "loadError": "The crypto withdraw page failed to load.",
+    "deepLinkUnavailable": "The requested currency or network is unavailable; please choose again.",
+    "filters": {
+      "all": "All",
+      "popular": "Popular"
+    },
+    "toman": "Toman",
+    "zero": {
+      "title": "Insufficient balance",
+      "body": "Your crypto balance is not enough to withdraw.",
+      "backToWallet": "Back to wallet"
+    },
+    "kyc": {
+      "title": "Verification required",
+      "body": "You need to complete verification to access this section.",
+      "cta": "Start verification"
+    },
+    "limit": {
+      "countdown": "12:03:03",
+      "title": "Withdrawal restriction",
+      "body": "For the security of your assets, Toman withdrawals are unavailable for 24 hours after a password reset.",
+      "backToDashboard": "Back to dashboard"
+    },
+    "dailyLimitation": {
+      "infoLabel": "Info",
+      "title": "Daily withdraw limit",
+      "body": "Your daily withdraw limit depends on your verification level. Upgrade to increase it.",
+      "exhaustedBody": "Your daily withdraw limit is used up. Upgrade your verification level to increase it.",
+      "level1": "Level 1",
+      "level2": "Level 2",
+      "upgradeCta": "Upgrade verification",
+      "gotIt": "Got it",
+      "toman": "Toman",
+      "billion": "billion",
+      "million": "million",
+      "unlimited": "Unlimited"
+    },
+    "amount": {
+      "required": "Enter a withdrawal amount.",
+      "invalid": "The withdrawal amount is invalid.",
+      "belowMinimum": "The minimum withdrawal is {{amount}}.",
+      "insufficient": "Your balance is not enough.",
+      "finalNotPositive": "The final amount must be greater than zero."
+    },
+    "networkLabels": {
+      "vm": {
+        "ETHEREUM": "Ethereum",
+        "BITCOIN": "Bitcoin",
+        "BSC": "BNB Smart Chain",
+        "TRON": "Tron"
+      },
+      "prefix": "{{name}} network"
+    },
+    "qr": {
+      "title": "Scan QR code",
+      "addressTitle": "Scan destination address",
+      "tagTitle": "Scan tag",
+      "hint": "Hold the QR code inside the frame.",
+      "starting": "Preparing the camera…",
+      "denied": "Camera access was not granted.",
+      "deniedHelp": "Enable camera access in your browser settings to scan.",
+      "unsupported": "No camera is available for scanning.",
+      "insecure": "Camera access requires a secure (HTTPS) connection.",
+      "error": "The camera failed to start.",
+      "retry": "Try again",
+      "torchOn": "Turn on the light",
+      "torchOff": "Turn off the light",
+      "invalidAddress": "The scanned code is not a valid address for this network.",
+      "invalidTag": "The scanned code is not a valid tag.",
+      "success": "Address captured.",
+      "cancel": "Cancel"
+    }
+  }
+}

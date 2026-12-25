@@ -1,0 +1,90 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+@source "../../../libs/uikit/src/";
+@import "@narbit/uikit/styles/globals.css";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: var(--font-family, system-ui, sans-serif);
+    scroll-behavior: smooth;
+  }
+
+  body[data-scroll-locked] {
+    margin-right: 0 !important;
+  }
+
+  html[lang="fa"] body {
+    font-family: var(
+      --font-iran-yekan-x-fa-num,
+      "IRANYekanXFaNum",
+      "Tahoma",
+      system-ui,
+      sans-serif
+    );
+  }
+
+  /* RTL Support */
+  [dir="rtl"] {
+    direction: rtl;
+  }
+
+  [dir="ltr"] {
+    direction: ltr;
+  }
+
+  /* RTL text alignment utilities */
+  [dir="rtl"] .rtl\:text-right {
+    text-align: right;
+  }
+
+  [dir="ltr"] .ltr\:text-left {
+    text-align: left;
+  }
+
+  /* View Transition API - Theme transition animation */
+  ::view-transition-old(root) {
+    animation-delay: 250ms;
+  }
+
+  ::view-transition-new(root) {
+    animation: circle-in 500ms;
+  }
+
+  @keyframes circle-in {
+    from {
+      clip-path: circle(
+        0% at var(--theme-transition-x, 50%) var(--theme-transition-y, 0%)
+      );
+    }
+    to {
+      clip-path: circle(
+        150% at var(--theme-transition-x, 50%) var(--theme-transition-y, 0%)
+      );
+    }
+  }
+}
+
+.hide-scroll {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.hide-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+.parallax-layer {
+  transform: translate3d(0, var(--parallax-y, 0px), 0);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parallax-layer {
+    transform: none;
+  }
+}

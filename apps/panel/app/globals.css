@@ -1,0 +1,551 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+@source "../../../libs/uikit/src/";
+@import "@narbit/uikit/styles/globals.css";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground lg:bg-primary-foreground;
+    font-family: var(--font-family, system-ui, sans-serif);
+    /* Published by OfflineBanner while the bar is on screen. 0px when online. */
+    padding-top: var(--offline-banner-height, 0px);
+  }
+
+  /* Language-specific fonts */
+  html[lang="fa"] body {
+    font-family: var(
+      --font-iran-yekan-x-fa-num,
+      "IRANYekanXFaNum",
+      "Tahoma",
+      system-ui,
+      sans-serif
+    );
+  }
+
+  html.locale-en body {
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+
+  /* RTL Support */
+  [dir="rtl"] {
+    direction: rtl;
+  }
+
+  [dir="ltr"] {
+    direction: ltr;
+  }
+
+  /* RTL text alignment utilities */
+  [dir="rtl"] .rtl\:text-right {
+    text-align: right;
+  }
+
+  [dir="ltr"] .ltr\:text-left {
+    text-align: left;
+  }
+}
+
+/* Sits under the offline banner. `top-0` would slide the navbar back over it. */
+.app-chrome {
+  top: var(--offline-banner-height, 0px);
+}
+
+/* Dashboard banner swiper pagination */
+.dashboard-banner-swiper .swiper-pagination {
+  position: relative;
+  margin-top: 12px;
+}
+
+.dashboard-banner-swiper .swiper-pagination-bullet {
+  width: 4px;
+  height: 4px;
+  background: var(--input);
+  opacity: 0.4;
+  border-radius: 9999px;
+  transition: all 0.2s;
+}
+
+.dashboard-banner-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--muted-foreground);
+}
+
+/* hide-scroll */
+.hide-scroll {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.hide-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* custom-scroll */
+.custom-scroll::-webkit-scrollbar {
+  width: 4px !important;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #b4b2a956 !important;
+  border-radius: 99px !important;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #88878096 !important;
+}
+.custom-scroll::-webkit-scrollbar-button {
+  display: none !important;
+}
+
+/* qr scanner viewfinder sweep — hidden under prefers-reduced-motion via
+   `motion-reduce:hidden` on the element itself. */
+/* The element is the full height of the cutout, so translateY(100%) sweeps
+   exactly one frame height regardless of viewport size. */
+@keyframes qr-scan-sweep {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.qr-scan-line {
+  animation: qr-scan-sweep 2.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Biometric login mark: face-scan and fingerprint draw on, then crossfade.
+   Ported from scan-fingerprint-loop.svg. Stroke is currentColor. */
+.biometric-scan-loop .bio-path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--len);
+}
+
+.biometric-scan-loop .bio-face-group,
+.biometric-scan-loop .bio-fp-group {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.biometric-scan-loop .bio-face-group {
+  animation: bio-face-group 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-fp-group {
+  animation: bio-fp-group 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-face-path {
+  animation: bio-draw-face 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.biometric-scan-loop .bio-fp-path {
+  animation: bio-draw-fp 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes bio-face-group {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+  4% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  46% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  54% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  96% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+}
+
+@keyframes bio-fp-group {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+  4% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  46% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  54% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  96% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.5;
+    transform: scale(0.925);
+  }
+}
+
+@keyframes bio-draw-face {
+  0% {
+    stroke-dashoffset: var(--len);
+  }
+  4% {
+    stroke-dashoffset: var(--len);
+  }
+  26% {
+    stroke-dashoffset: 0;
+  }
+  54% {
+    stroke-dashoffset: 0;
+  }
+  55% {
+    stroke-dashoffset: var(--len);
+  }
+  100% {
+    stroke-dashoffset: var(--len);
+  }
+}
+
+@keyframes bio-draw-fp {
+  0% {
+    stroke-dashoffset: var(--len);
+  }
+  1% {
+    stroke-dashoffset: var(--len);
+  }
+  46% {
+    stroke-dashoffset: var(--len);
+  }
+  50% {
+    stroke-dashoffset: var(--len);
+  }
+  70% {
+    stroke-dashoffset: 0;
+  }
+  96% {
+    stroke-dashoffset: 0;
+  }
+  99% {
+    stroke-dashoffset: var(--len);
+  }
+  100% {
+    stroke-dashoffset: var(--len);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .biometric-scan-loop .bio-face-group {
+    display: none;
+  }
+
+  .biometric-scan-loop .bio-fp-group,
+  .biometric-scan-loop .bio-fp-path {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .biometric-scan-loop .bio-fp-path {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Mobile bottom-nav icons: fill rises from below on activation, details
+   (inner lines) recolor/clip in sync, then a press-and-bounce pop.
+   Ported from icon-animation.html. Outline/details use currentColor, so the
+   tab's text color drives muted ↔ accent. */
+.nav-icon {
+  --nav-ease: cubic-bezier(0.3, 0.7, 0.2, 1);
+  display: block;
+  overflow: visible;
+}
+
+.nav-icon .nav-icon-outline {
+  stroke: currentColor;
+}
+
+.nav-icon .nav-icon-fill {
+  fill: var(--color-orange-500, #ff5c00);
+}
+
+.nav-icon .nav-icon-details {
+  color: currentColor;
+}
+
+/* lower clip slides up to reveal the fill; upper clip shrinks off the details */
+.nav-icon .nav-icon-fill-clip,
+.nav-icon .nav-icon-cover-clip {
+  transition: transform 380ms var(--nav-ease);
+}
+
+.nav-icon .nav-icon-fill-clip {
+  transform: translateY(24px);
+}
+
+.nav-icon .nav-icon-cover-clip {
+  transform: translateY(0);
+}
+
+.nav-tab-active .nav-icon .nav-icon-fill-clip {
+  transform: translateY(0);
+}
+
+.nav-tab-active .nav-icon .nav-icon-cover-clip {
+  transform: translateY(-24px);
+}
+
+.nav-tab-active .nav-icon {
+  animation: nav-icon-pop 420ms var(--nav-ease);
+}
+
+/* trade: stroke-only, arrows swap-nudge */
+.nav-icon-trade path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke-width 200ms ease;
+}
+
+.nav-tab-active .nav-icon-trade path {
+  stroke-width: 2;
+}
+
+.nav-tab-active .nav-icon-trade .nav-arrow-top {
+  animation: nav-nudge-left 420ms var(--nav-ease);
+}
+
+.nav-tab-active .nav-icon-trade .nav-arrow-bot {
+  animation: nav-nudge-right 420ms var(--nav-ease);
+}
+
+@keyframes nav-icon-pop {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.86);
+  }
+  65% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes nav-nudge-left {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  45% {
+    transform: translateX(-3px);
+  }
+}
+
+@keyframes nav-nudge-right {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  45% {
+    transform: translateX(3px);
+  }
+}
+
+/* no motion on first paint (initially active tab appears settled) */
+.bottom-nav:not([data-ready]),
+.bottom-nav:not([data-ready]) * {
+  transition: none !important;
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-icon .nav-icon-fill-clip,
+  .nav-icon .nav-icon-cover-clip {
+    transition: none;
+  }
+
+  .nav-tab-active .nav-icon,
+  .nav-tab-active .nav-icon-trade g {
+    animation: none;
+  }
+}
+
+/* Mobile app bar (AppHeaderAuthorized). Ported from header-panel.html.
+   While the profile drawer is open the bar is raised above the Sheet overlay
+   (z-50) so its profile button can morph into the drawer's close X; bell and
+   logo step aside. Radix sets `pointer-events: none` on body while the drawer
+   is modal, so the raised bar opts back in. z-index drops only after the
+   drawer's exit animation so the X → profile morph stays visible. */
+.app-bar {
+  --app-bar-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --app-bar-ease-in: cubic-bezier(0.55, 0, 0.75, 0.25);
+}
+
+@media (width < 64rem) {
+  .app-bar {
+    transition:
+      translate 300ms cubic-bezier(0.3, 0.7, 0.2, 1),
+      z-index 0s linear 450ms;
+  }
+
+  .app-bar[data-menu-open] {
+    z-index: 60;
+    pointer-events: auto;
+    transition:
+      translate 300ms cubic-bezier(0.3, 0.7, 0.2, 1),
+      z-index 0s;
+  }
+}
+
+.app-bar .app-bar-icon-btn {
+  transition: transform 200ms var(--app-bar-ease-out);
+}
+
+.app-bar .app-bar-icon-btn:active {
+  transform: scale(0.92);
+}
+
+/* bell + logo leave when the menu opens */
+.app-bar .app-bar-fade {
+  transition:
+    opacity 220ms var(--app-bar-ease-out) 180ms,
+    transform 320ms var(--app-bar-ease-out) 140ms,
+    visibility 0s linear 0s;
+}
+
+.app-bar[data-menu-open] .app-bar-fade {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 160ms var(--app-bar-ease-in),
+    transform 200ms var(--app-bar-ease-in),
+    visibility 0s linear 200ms;
+}
+
+.app-bar[data-menu-open] .app-bar-bell {
+  transform: translateX(-8px) scale(0.85);
+}
+
+.app-bar[data-menu-open] .app-bar-logo {
+  transform: translateX(8px) scale(0.85);
+}
+
+/* profile ⇄ X morph */
+.app-bar .morph-ring,
+.app-bar .morph-figure,
+.app-bar .morph-x,
+.app-bar .morph-x-line {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.app-bar .morph-ring {
+  stroke-dasharray: 58.12;
+  stroke-dashoffset: 0;
+  transform: rotate(0deg);
+  transition:
+    stroke-dashoffset 340ms var(--app-bar-ease-out) 120ms,
+    transform 400ms var(--app-bar-ease-out) 120ms;
+}
+
+.app-bar .morph-figure {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 200ms linear 200ms,
+    transform 320ms var(--app-bar-ease-out) 180ms;
+}
+
+.app-bar .morph-x {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.6);
+  transition:
+    transform 220ms var(--app-bar-ease-in),
+    opacity 120ms linear 100ms;
+}
+
+.app-bar .morph-x-line {
+  stroke-dasharray: 17;
+  stroke-dashoffset: 17;
+  transition: stroke-dashoffset 180ms var(--app-bar-ease-in);
+}
+
+.app-bar[data-menu-open] .morph-ring {
+  stroke-dashoffset: 58.12;
+  transform: rotate(-180deg);
+  transition:
+    stroke-dashoffset 260ms var(--app-bar-ease-in),
+    transform 300ms var(--app-bar-ease-in);
+}
+
+.app-bar[data-menu-open] .morph-figure {
+  opacity: 0;
+  transform: translateY(3px) scale(0.5);
+  transition:
+    opacity 140ms linear,
+    transform 200ms var(--app-bar-ease-in);
+}
+
+.app-bar[data-menu-open] .morph-x {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+  transition:
+    transform 420ms var(--app-bar-ease-out) 140ms,
+    opacity 80ms linear 140ms;
+}
+
+.app-bar[data-menu-open] .morph-x-line {
+  stroke-dashoffset: 0;
+}
+
+.app-bar[data-menu-open] .morph-x-line-a {
+  transition: stroke-dashoffset 260ms var(--app-bar-ease-out) 160ms;
+}
+
+.app-bar[data-menu-open] .morph-x-line-b {
+  transition: stroke-dashoffset 260ms var(--app-bar-ease-out) 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-bar,
+  .app-bar *,
+  .app-bar *::before,
+  .app-bar *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}

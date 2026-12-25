@@ -1,0 +1,170 @@
+{
+  "app": {
+    "name": "Narbit",
+    "seo_name": "Narbit",
+    "description": "Professional business solutions platform"
+  },
+  "nav": {
+    "home": "Home",
+    "trade": "Trade",
+    "prices": "Crypto Prices",
+    "invite": "Invite Friends",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "userPanel": "User Panel",
+    "settings": "Settings",
+    "profile": "Profile",
+    "application": "Application",
+    "markets": "Markets",
+    "card": "Virtual Cards",
+    "gift-cards": "Gift Cards",
+    "terms-of-use": "Terms of use"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "reset": "Reset",
+    "close": "Close",
+    "open": "Open",
+    "select": "Select",
+    "selectAll": "Select All",
+    "clear": "Clear",
+    "yes": "Yes",
+    "no": "No",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "noResults": "No results found",
+    "viewAll": "View All",
+    "showMore": "Show More",
+    "showLess": "Show Less"
+  },
+  "language": {
+    "switchTo": "Switch language to {{language}}",
+    "current": "Current language: {{language}}",
+    "english": "English",
+    "persian": "Persian"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "form": {
+    "required": "This field is required",
+    "invalid": "Invalid value",
+    "email": "Please enter a valid email address",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be no more than {{max}} characters",
+    "password": {
+      "weak": "Password is too weak",
+      "medium": "Password strength: Medium",
+      "strong": "Password strength: Strong"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember Me",
+    "loginSuccess": "Successfully logged in",
+    "loginError": "Invalid credentials",
+    "logoutSuccess": "Successfully logged out",
+    "welcomeBack": "Welcome Back",
+    "enterPhoneNumber": "Enter your phone number to continue",
+    "phoneNumber": "Phone Number",
+    "sendCode": "Send Code",
+    "sendingCode": "Sending Code...",
+    "verificationCode": "Verification Code",
+    "enterCode": "Enter the 6-digit code sent to",
+    "verify": "Verify",
+    "verifying": "Verifying...",
+    "resendCode": "Resend Code",
+    "resendIn": "Resend code in {{seconds}}",
+    "codeExpired": "Code has expired. Please request a new one.",
+    "invalidCode": "Invalid verification code",
+    "invalidPhone": "Please enter a valid phone number",
+    "changePhone": "Change Phone Number",
+    "termsNotice": "By continuing, you agree to our Terms of Service and Privacy Policy",
+    "alreadyHaveAccount": "Already have an account?"
+  },
+  "pagination": {
+    "page": "Page {{current}} of {{total}}",
+    "first": "First",
+    "last": "Last",
+    "next": "Next",
+    "previous": "Previous",
+    "perPage": "Items per page"
+  },
+  "table": {
+    "noData": "No data available",
+    "rowsSelected": "{{count}} row(s) selected",
+    "actions": "Actions"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundTitle": "404 Error",
+    "notFoundDescription": "The page you are looking for could not be found. Start again from home.",
+    "backToHome": "Back to Home",
+    "serverError": "Server error",
+    "serverErrorTitle": "500 Error",
+    "serverErrorDescription": "The server is unreachable right now. Please try again.",
+    "refresh": "Refresh",
+    "unauthorized": "Unauthorized access",
+    "forbidden": "Access forbidden",
+    "networkError": "Network error. Please check your connection."
+  },
+  "apiError": {
+    "generic": "An unexpected error occurred. Please try again."
+  },
+  "footer": {
+    "copyright": "© {{year}} Narbit. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "underDevelopment": {
+    "title": "Updating...",
+    "description": "The website is being updated and improved. Please try again in a few minutes.",
+    "checkAgain": "Check Again"
+  },
+  "calendar": {
+    "daysShort": ["Sa", "Su", "Mo", "Tu", "We", "Th", "Fr"],
+    "months": [
+      "Farvardin",
+      "Ordibehesht",
+      "Khordad",
+      "Tir",
+      "Mordad",
+      "Shahrivar",
+      "Mehr",
+      "Aban",
+      "Azar",
+      "Dey",
+      "Bahman",
+      "Esfand"
+    ]
+  }
+}

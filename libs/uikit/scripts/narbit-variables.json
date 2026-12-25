@@ -1,0 +1,4865 @@
+[
+  {
+    "Primitives": {
+      "modes": {
+        "Mode 1": {
+          "radius": {
+            "radius": {
+              "$codeSyntax": {
+                "WEB": "var(--radius)"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$description": "Border radius for card, input and buttons",
+              "$type": "float",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Primitives",
+              "$value": "{border radius.rounded-lg}"
+            },
+            "radius-md": {
+              "$codeSyntax": {
+                "WEB": "calc(var(--radius) - 2px)"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$description": "Medium border radius for card, input and buttons",
+              "$type": "float",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Primitives",
+              "$value": "{border radius.rounded-md}"
+            },
+            "radius-sm": {
+              "$codeSyntax": {
+                "WEB": "calc(var(--radius) - 4px)"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$description": "Small border radius for card, input and buttons",
+              "$type": "float",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Primitives",
+              "$value": "{border radius.rounded}"
+            }
+          },
+          "state": {
+            "hover": {
+              "$scopes": ["OPACITY"],
+              "$type": "float",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Primitives",
+              "$value": "{opacity.opacity-80}"
+            },
+            "disabled": {
+              "$scopes": ["OPACITY"],
+              "$type": "float",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Primitives",
+              "$value": "{opacity.opacity-50}"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "shadcn/ui": {
+      "modes": {
+        "light/slate": {
+          "10": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.1)"
+          },
+          "20": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.2)"
+          },
+          "30": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.3)"
+          },
+          "40": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.4)"
+          },
+          "50": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.5)"
+          },
+          "60": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.6)"
+          },
+          "70": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.7)"
+          },
+          "80": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.8)"
+          },
+          "90": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.9)"
+          },
+          "background": {
+            "$codeSyntax": {
+              "WEB": "var(--background)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Default background colour of <body />, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "transparent": {
+            "Brand": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.9)"
+              }
+            },
+            "B&W": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.9)"
+              }
+            }
+          },
+          "sidebar": {
+            "background": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-background)"
+              },
+              "$scopes": ["ALL_SCOPES"],
+              "$description": "Background for the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.50}"
+            },
+            "foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Text colour for sidebar elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.700}"
+            },
+            "foreground-70": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground) / .7"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Secondary symbols in the sidebar",
+              "$type": "color",
+              "$value": "rgba(51, 65, 85, 0.7)"
+            },
+            "primary": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Color for the buttons and accent elements in the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.900}"
+            },
+            "primary-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols color on the primary elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.50}"
+            },
+            "accent": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Accent surfaces, hover and other interactions",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.100}"
+            },
+            "accent-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols on the accent surfaces in active state",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.900}"
+            },
+            "border": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-border)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.200}"
+            },
+            "ring": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-ring)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.400}"
+            }
+          },
+          "bg-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(241, 245, 249, 0.4)"
+          },
+          "bg-muted-50": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .5"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(241, 245, 249, 0.5)"
+          },
+          "bg-accent-50": {
+            "$codeSyntax": {
+              "WEB": "var(--accent) / .5"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$value": "rgba(241, 245, 249, 0.5)"
+          },
+          "foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$description": "Text colour for background elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "muted": {
+            "$codeSyntax": {
+              "WEB": "var(--muted)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.100}"
+          },
+          "muted-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--muted-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for muted elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.500}"
+          },
+          "card": {
+            "$codeSyntax": {
+              "WEB": "var(--card)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background color for <Card />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "card-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--card-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Text colour for card element",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "popover": {
+            "$codeSyntax": {
+              "WEB": "var(--popover)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background colour for popovers such as <DropdownMenu />, <HoverCard />, <Popover />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "popover-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--popover-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Text colour for popover elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "border": {
+            "$codeSyntax": {
+              "WEB": "var(--border)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Default border colour",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.200}"
+          },
+          "border-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted border like it Toast Buttons.",
+            "$type": "color",
+            "$value": "rgba(241, 245, 249, 0.4)"
+          },
+          "border-destructive-50": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .5"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for outlining destructive elements, such as buttons or alerts",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.200}"
+          },
+          "input": {
+            "$codeSyntax": {
+              "WEB": "var(--input)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Border colour for inputs such as <Input />, <Select />, <Textarea />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.200}"
+          },
+          "primary": {
+            "$codeSyntax": {
+              "WEB": "var(--primary)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Primary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.900}"
+          },
+          "primary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--primary-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Primary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "hover:primary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the primary button background on hover (because there is no HSLA or RGBA support in variables now)",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.800}"
+          },
+          "secondary": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Secondary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.100}"
+          },
+          "secondary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Secondary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.900}"
+          },
+          "hover:secondary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the secondary button background on hover",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.200}"
+          },
+          "accent": {
+            "$codeSyntax": {
+              "WEB": "var(--accent)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.100}"
+          },
+          "accent-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--accent-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for accent elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.900}"
+          },
+          "destructive": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for destructive actions such as <Button variant=\"destructive\"> and <Toast variant=\"destructive\">",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.600}"
+          },
+          "destructive-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "hover:destructive": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.500}"
+          },
+          "bg-destructive-10": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .1"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(220, 38, 38, 0.1)"
+          },
+          "hover:destructive-20": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .2"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(220, 38, 38, 0.2)"
+          },
+          "ring": {
+            "$codeSyntax": {
+              "WEB": "var(--focus)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Ring colour used for focus state",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.500}"
+          },
+          "success": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.600}"
+          },
+          "hover:succes": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.700}"
+          },
+          "neon-green": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "#adfa1d"
+          },
+          "brand": {
+            "original": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff5c00"
+            }
+          }
+        },
+        "dark/slate": {
+          "10": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.1)"
+          },
+          "20": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.2)"
+          },
+          "30": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.3)"
+          },
+          "40": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.4)"
+          },
+          "50": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.5)"
+          },
+          "60": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.6)"
+          },
+          "70": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.7)"
+          },
+          "80": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.8)"
+          },
+          "90": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.9)"
+          },
+          "background": {
+            "$codeSyntax": {
+              "WEB": "var(--background)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Default background colour of <body />, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "transparent": {
+            "Brand": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.9)"
+              }
+            },
+            "B&W": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.9)"
+              }
+            }
+          },
+          "sidebar": {
+            "background": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-background)"
+              },
+              "$scopes": ["ALL_SCOPES"],
+              "$description": "Background for the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.900}"
+            },
+            "foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Text colour for sidebar elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.100}"
+            },
+            "foreground-70": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground) / .7"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Secondary symbols in the sidebar",
+              "$type": "color",
+              "$value": "rgba(241, 245, 249, 0.7)"
+            },
+            "primary": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Color for the buttons and accent elements in the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{blue.700}"
+            },
+            "primary-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols color on the primary elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{base.white}"
+            },
+            "accent": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Accent surfaces, hover and other interactions",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.800}"
+            },
+            "accent-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols on the accent surfaces in active state",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.100}"
+            },
+            "border": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-border)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.800}"
+            },
+            "ring": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-ring)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{slate.300}"
+            }
+          },
+          "bg-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(30, 41, 59, 0.4)"
+          },
+          "bg-muted-50": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .5"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(30, 41, 59, 0.5)"
+          },
+          "bg-accent-50": {
+            "$codeSyntax": {
+              "WEB": "var(--accent) / .5"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$value": "rgba(30, 41, 59, 0.5)"
+          },
+          "foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$description": "Text colour for background elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "muted": {
+            "$codeSyntax": {
+              "WEB": "var(--muted)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.800}"
+          },
+          "muted-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--muted-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for muted elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.400}"
+          },
+          "card": {
+            "$codeSyntax": {
+              "WEB": "var(--card)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background color for <Card />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "card-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--card-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Text colour for card element",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "popover": {
+            "$codeSyntax": {
+              "WEB": "var(--popover)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background colour for popovers such as <DropdownMenu />, <HoverCard />, <Popover />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.950}"
+          },
+          "popover-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--popover-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Text colour for popover elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "border": {
+            "$codeSyntax": {
+              "WEB": "var(--border)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Default border colour",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.700}"
+          },
+          "border-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted border like it Toast Buttons.",
+            "$type": "color",
+            "$value": "rgba(30, 41, 59, 0.4)"
+          },
+          "border-destructive-50": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .5"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for outlining destructive elements, such as buttons or alerts",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.900}"
+          },
+          "input": {
+            "$codeSyntax": {
+              "WEB": "var(--input)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Border colour for inputs such as <Input />, <Select />, <Textarea />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.700}"
+          },
+          "primary": {
+            "$codeSyntax": {
+              "WEB": "var(--primary)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Primary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "primary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--primary-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Primary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.900}"
+          },
+          "hover:primary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the primary button background on hover (because there is no HSLA or RGBA support in variables now)",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.100}"
+          },
+          "secondary": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Secondary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.800}"
+          },
+          "secondary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Secondary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "hover:secondary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the secondary button background on hover",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.700}"
+          },
+          "accent": {
+            "$codeSyntax": {
+              "WEB": "var(--accent)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.800}"
+          },
+          "accent-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--accent-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for accent elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "destructive": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for destructive actions such as <Button variant=\"destructive\"> and <Toast variant=\"destructive\">",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.900}"
+          },
+          "destructive-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.50}"
+          },
+          "hover:destructive": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.800}"
+          },
+          "bg-destructive-10": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .1"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(127, 29, 29, 0.1)"
+          },
+          "hover:destructive-20": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .2"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(127, 29, 29, 0.2)"
+          },
+          "ring": {
+            "$codeSyntax": {
+              "WEB": "var(--focus)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Ring colour used for focus state",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{slate.400}"
+          },
+          "success": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.500}"
+          },
+          "hover:succes": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.600}"
+          },
+          "neon-green": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "#adfa1d"
+          },
+          "brand": {
+            "original": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff5c00"
+            }
+          }
+        },
+        "light/zinc": {
+          "10": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.1)"
+          },
+          "20": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.2)"
+          },
+          "30": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.3)"
+          },
+          "40": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.4)"
+          },
+          "50": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.5)"
+          },
+          "60": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.6)"
+          },
+          "70": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.7)"
+          },
+          "80": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.8)"
+          },
+          "90": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.9)"
+          },
+          "background": {
+            "$codeSyntax": {
+              "WEB": "var(--background)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Default background colour of <body />, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "transparent": {
+            "Brand": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.9)"
+              }
+            },
+            "B&W": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 255, 255, 0.9)"
+              }
+            }
+          },
+          "sidebar": {
+            "background": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-background)"
+              },
+              "$scopes": ["ALL_SCOPES"],
+              "$description": "Background for the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.50}"
+            },
+            "foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Text colour for sidebar elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.700}"
+            },
+            "foreground-70": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground) / .7"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Secondary symbols in the sidebar",
+              "$type": "color",
+              "$value": "rgba(63, 63, 70, 0.7)"
+            },
+            "primary": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Color for the buttons and accent elements in the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.900}"
+            },
+            "primary-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols color on the primary elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.50}"
+            },
+            "accent": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Accent surfaces, hover and other interactions",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.100}"
+            },
+            "accent-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols on the accent surfaces in active state",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.900}"
+            },
+            "border": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-border)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.200}"
+            },
+            "ring": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-ring)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.400}"
+            }
+          },
+          "bg-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(244, 244, 245, 0.4)"
+          },
+          "bg-muted-50": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .5"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(244, 244, 245, 0.5)"
+          },
+          "bg-accent-50": {
+            "$codeSyntax": {
+              "WEB": "var(--accent) / .5"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$value": "rgba(244, 244, 245, 0.5)"
+          },
+          "foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$description": "Text colour for background elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "muted": {
+            "$codeSyntax": {
+              "WEB": "var(--muted)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.100}"
+          },
+          "muted-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--muted-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for muted elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.500}"
+          },
+          "card": {
+            "$codeSyntax": {
+              "WEB": "var(--card)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background color for <Card />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "card-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--card-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Text colour for card element",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "popover": {
+            "$codeSyntax": {
+              "WEB": "var(--popover)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background colour for popovers such as <DropdownMenu />, <HoverCard />, <Popover />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{base.white}"
+          },
+          "popover-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--popover-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Text colour for popover elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "border": {
+            "$codeSyntax": {
+              "WEB": "var(--border)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Default border colour",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.200}"
+          },
+          "border-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted border like it Toast Buttons.",
+            "$type": "color",
+            "$value": "rgba(244, 244, 245, 0.4)"
+          },
+          "border-destructive-50": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .5"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for outlining destructive elements, such as buttons or alerts",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.200}"
+          },
+          "input": {
+            "$codeSyntax": {
+              "WEB": "var(--input)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Border colour for inputs such as <Input />, <Select />, <Textarea />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.200}"
+          },
+          "primary": {
+            "$codeSyntax": {
+              "WEB": "var(--primary)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Primary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.900}"
+          },
+          "primary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--primary-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Primary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "hover:primary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the primary button background on hover (because there is no HSLA or RGBA support in variables now)",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.800}"
+          },
+          "secondary": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Secondary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.100}"
+          },
+          "secondary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Secondary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.900}"
+          },
+          "hover:secondary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the secondary button background on hover",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.200}"
+          },
+          "accent": {
+            "$codeSyntax": {
+              "WEB": "var(--accent)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.100}"
+          },
+          "accent-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--accent-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for accent elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.900}"
+          },
+          "destructive": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for destructive actions such as <Button variant=\"destructive\"> and <Toast variant=\"destructive\">",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.600}"
+          },
+          "destructive-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "hover:destructive": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.500}"
+          },
+          "bg-destructive-10": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .1"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(220, 38, 38, 0.1)"
+          },
+          "hover:destructive-20": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .2"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(220, 38, 38, 0.2)"
+          },
+          "ring": {
+            "$codeSyntax": {
+              "WEB": "var(--focus)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Ring colour used for focus state",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.500}"
+          },
+          "success": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.600}"
+          },
+          "hover:succes": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.700}"
+          },
+          "neon-green": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "#adfa1d"
+          },
+          "brand": {
+            "original": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff5c00"
+            }
+          }
+        },
+        "dark/zinc": {
+          "10": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.1)"
+          },
+          "20": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.2)"
+          },
+          "30": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.3)"
+          },
+          "40": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.4)"
+          },
+          "50": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.5)"
+          },
+          "60": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.6)"
+          },
+          "70": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.7)"
+          },
+          "80": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.8)"
+          },
+          "90": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(255, 92, 0, 0.9)"
+          },
+          "background": {
+            "$codeSyntax": {
+              "WEB": "var(--background)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Default background colour of <body />, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "transparent": {
+            "Brand": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(255, 92, 0, 0.9)"
+              }
+            },
+            "B&W": {
+              "10": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.1)"
+              },
+              "20": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.2)"
+              },
+              "30": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.3)"
+              },
+              "40": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.4)"
+              },
+              "50": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.5)"
+              },
+              "60": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.6)"
+              },
+              "70": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.7)"
+              },
+              "80": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.8)"
+              },
+              "90": {
+                "$scopes": ["ALL_SCOPES"],
+                "$type": "color",
+                "$value": "rgba(0, 0, 0, 0.9)"
+              }
+            }
+          },
+          "sidebar": {
+            "background": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-background)"
+              },
+              "$scopes": ["ALL_SCOPES"],
+              "$description": "Background for the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.900}"
+            },
+            "foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Text colour for sidebar elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.100}"
+            },
+            "foreground-70": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-foreground) / .7"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Secondary symbols in the sidebar",
+              "$type": "color",
+              "$value": "rgba(244, 244, 245, 0.7)"
+            },
+            "primary": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Color for the buttons and accent elements in the sidebar",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{blue.700}"
+            },
+            "primary-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-primary-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols color on the primary elements",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{base.white}"
+            },
+            "accent": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Accent surfaces, hover and other interactions",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.800}"
+            },
+            "accent-foreground": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-accent-foreground)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$description": "Symbols on the accent surfaces in active state",
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.100}"
+            },
+            "border": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-border)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.800}"
+            },
+            "ring": {
+              "$codeSyntax": {
+                "WEB": "var(--sidebar-ring)"
+              },
+              "$scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "TEXT_FILL",
+                "STROKE_COLOR"
+              ],
+              "$type": "color",
+              "$libraryName": "",
+              "$collectionName": "Tailwind Colors",
+              "$value": "{zinc.300}"
+            }
+          },
+          "bg-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(39, 39, 42, 0.4)"
+          },
+          "bg-muted-50": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .5"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$value": "rgba(39, 39, 42, 0.5)"
+          },
+          "bg-accent-50": {
+            "$codeSyntax": {
+              "WEB": "var(--accent) / .5"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$value": "rgba(39, 39, 42, 0.5)"
+          },
+          "foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$description": "Text colour for background elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "muted": {
+            "$codeSyntax": {
+              "WEB": "var(--muted)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted backgrounds such as <TabsList />, <Skeleton /> and <Switch />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.800}"
+          },
+          "muted-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--muted-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for muted elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.400}"
+          },
+          "card": {
+            "$codeSyntax": {
+              "WEB": "var(--card)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background color for <Card />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "card-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--card-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Text colour for card element",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "popover": {
+            "$codeSyntax": {
+              "WEB": "var(--popover)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Background colour for popovers such as <DropdownMenu />, <HoverCard />, <Popover />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.950}"
+          },
+          "popover-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--popover-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Text colour for popover elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "border": {
+            "$codeSyntax": {
+              "WEB": "var(--border)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Default border colour",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.700}"
+          },
+          "border-muted-40": {
+            "$codeSyntax": {
+              "WEB": "var(--muted) / .4"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Muted border like it Toast Buttons.",
+            "$type": "color",
+            "$value": "rgba(39, 39, 42, 0.4)"
+          },
+          "border-destructive-50": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .5"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for outlining destructive elements, such as buttons or alerts",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.900}"
+          },
+          "input": {
+            "$codeSyntax": {
+              "WEB": "var(--input)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"],
+            "$description": "Border colour for inputs such as <Input />, <Select />, <Textarea />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.700}"
+          },
+          "primary": {
+            "$codeSyntax": {
+              "WEB": "var(--primary)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Primary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "primary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--primary-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Primary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.900}"
+          },
+          "hover:primary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the primary button background on hover (because there is no HSLA or RGBA support in variables now)",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.100}"
+          },
+          "secondary": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Secondary colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.800}"
+          },
+          "secondary-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--secondary-foreground)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"],
+            "$description": "Secondary text colour for <Button />",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "hover:secondary": {
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Placeholder colour of the secondary button background on hover",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.700}"
+          },
+          "accent": {
+            "$codeSyntax": {
+              "WEB": "var(--accent)"
+            },
+            "$scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "$description": "Accent colour for hover effects on <DropdownMenuItem>, <SelectItem>, etc.",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.800}"
+          },
+          "accent-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--accent-foreground)"
+            },
+            "$scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "$description": "Text colour for accent elements",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "destructive": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive)"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$description": "Used for destructive actions such as <Button variant=\"destructive\"> and <Toast variant=\"destructive\">",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.900}"
+          },
+          "destructive-foreground": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive-foreground)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "TEXT_FILL",
+              "STROKE_COLOR"
+            ],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.50}"
+          },
+          "hover:destructive": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{red.800}"
+          },
+          "bg-destructive-10": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .1"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(127, 29, 29, 0.1)"
+          },
+          "hover:destructive-20": {
+            "$codeSyntax": {
+              "WEB": "var(--destructive) / .2"
+            },
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "rgba(127, 29, 29, 0.2)"
+          },
+          "ring": {
+            "$codeSyntax": {
+              "WEB": "var(--focus)"
+            },
+            "$scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR",
+              "EFFECT_COLOR"
+            ],
+            "$description": "Ring colour used for focus state",
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{zinc.400}"
+          },
+          "success": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.500}"
+          },
+          "hover:succes": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$libraryName": "",
+            "$collectionName": "Tailwind Colors",
+            "$value": "{green.600}"
+          },
+          "neon-green": {
+            "$scopes": ["ALL_SCOPES"],
+            "$type": "color",
+            "$value": "#adfa1d"
+          },
+          "brand": {
+            "original": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff5c00"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "Tailwind Colors": {
+      "modes": {
+        "Mode 1": {
+          "base": {
+            "black": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#000000"
+            },
+            "white": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ffffff"
+            }
+          },
+          "slate": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f8fafc"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f1f5f9"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e2e8f0"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#cbd5e1"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#94a3b8"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#64748b"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#475569"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#334155"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1e293b"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0f172a"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#020617"
+            }
+          },
+          "gray": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f9fafb"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f3f4f6"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e5e7eb"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d1d5db"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#9ca3af"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#6b7280"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4b5563"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#374151"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1f2937"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#111827"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#030712"
+            }
+          },
+          "zinc": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fafafa"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f4f4f5"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e4e4e7"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d4d4d8"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a1a1aa"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#71717a"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#52525b"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#3f3f46"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#27272a"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#18181b"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#09090b"
+            }
+          },
+          "neutral": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fafafa"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f5f5f5"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e5e5e5"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d4d4d4"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a3a3a3"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#737373"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#525252"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#404040"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#262626"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#171717"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0a0a0a"
+            }
+          },
+          "stone": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fafaf9"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f5f5f4"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e7e5e4"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d6d3d1"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a8a29e"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#78716c"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#57534e"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#44403c"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#292524"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1c1917"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0c0a09"
+            }
+          },
+          "red": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fef2f2"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fee2e2"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fecaca"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fca5a5"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f87171"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ef4444"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#dc2626"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#b91c1c"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#991b1b"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#7f1d1d"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#450a0a"
+            }
+          },
+          "orange": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fff7ed"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ffdecc"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ffceb2"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ffbe99"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff9d66"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff7d33"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ff5c00"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#cc4a00"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#993700"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#662500"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4d1c00"
+            }
+          },
+          "amber": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fffbeb"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fef3c7"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fde68a"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fcd34d"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fbbf24"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f59e0b"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d97706"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#b45309"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#92400e"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#78350f"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#451a03"
+            }
+          },
+          "yellow": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fefce8"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fef9c3"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fef08a"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fde047"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#facc15"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#eab308"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ca8a04"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a16207"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#854d0e"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#713f12"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#422006"
+            }
+          },
+          "lime": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f7fee7"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ecfccb"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d9f99d"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#bef264"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a3e635"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#84cc16"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#65a30d"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4d7c0f"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#3f6212"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#365314"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#111111"
+            }
+          },
+          "green": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f0fdf4"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#dcfce7"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#bbf7d0"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#86efac"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4ade80"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#22c55e"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#16a34a"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#15803d"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#166534"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#14532d"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#052e16"
+            }
+          },
+          "emerald": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ecfdf5"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d1fae5"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a7f3d0"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#6ee7b7"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#34d399"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#10b981"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#059669"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#047857"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#065f46"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#064e3b"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#022c22"
+            }
+          },
+          "teal": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f0fdfa"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ccfbf1"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#99f6e4"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#5eead4"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#2dd4bf"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#14b8a6"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0d9488"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0f766e"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#115e59"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#134e4a"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#042f2e"
+            }
+          },
+          "cyan": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ecfeff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#cffafe"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a5f3fc"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#67e8f9"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#22d3ee"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#06b6d4"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0891b2"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0e7490"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#155e75"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#164e63"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#083344"
+            }
+          },
+          "sky": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f0f9ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e0f2fe"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#bae6fd"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#7dd3fc"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#38bdf8"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0ea5e9"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0284c7"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0369a1"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#075985"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#0c4a6e"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#082f49"
+            }
+          },
+          "blue": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#eff6ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#dbeafe"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#bfdbfe"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#93c5fd"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#60a5fa"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#3b82f6"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#2563eb"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1d4ed8"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1e40af"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1e3a8a"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#172554"
+            }
+          },
+          "indigo": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#eef2ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e0e7ff"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#c7d2fe"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a5b4fc"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#818cf8"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#6366f1"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4f46e5"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4338ca"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#3730a3"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#312e81"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#1e1b4b"
+            }
+          },
+          "violet": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f5f3ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ede9fe"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ddd6fe"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#c4b5fd"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a78bfa"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#8b5cf6"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#7c3aed"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#6d28d9"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#5b21b6"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4c1d95"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#2e1065"
+            }
+          },
+          "purple": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#faf5ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f3e8ff"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e9d5ff"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d8b4fe"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#c084fc"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a855f7"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#9333ea"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#7e22ce"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#6b21a8"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#581c87"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#3b0764"
+            }
+          },
+          "fuchsia": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fdf4ff"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fae8ff"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f5d0fe"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f0abfc"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e879f9"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#d946ef"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#c026d3"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#a21caf"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#86198f"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#701a75"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4a044e"
+            }
+          },
+          "pink": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fdf2f8"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fce7f3"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fbcfe8"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f9a8d4"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f472b6"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ec4899"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#db2777"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#be185d"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#9d174d"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#831843"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#500724"
+            }
+          },
+          "rose": {
+            "50": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fff1f2"
+            },
+            "100": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#ffe4e6"
+            },
+            "200": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fecdd3"
+            },
+            "300": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fda4af"
+            },
+            "400": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#fb7185"
+            },
+            "500": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#f43f5e"
+            },
+            "600": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#e11d48"
+            },
+            "700": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#be123c"
+            },
+            "800": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#9f1239"
+            },
+            "900": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#881337"
+            },
+            "950": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "color",
+              "$value": "#4c0519"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "Tailwind Primitives": {
+      "modes": {
+        "Mode 1": {
+          "border radius": {
+            "rounded-none": {
+              "$codeSyntax": {
+                "WEB": "rounded-none"
+              },
+              "$scopes": [
+                "CORNER_RADIUS",
+                "STROKE_FLOAT",
+                "EFFECT_FLOAT",
+                "OPACITY"
+              ],
+              "$type": "float",
+              "$value": 0
+            },
+            "rounded-sm": {
+              "$codeSyntax": {
+                "WEB": "rounded-sm"
+              },
+              "$scopes": [
+                "CORNER_RADIUS",
+                "STROKE_FLOAT",
+                "EFFECT_FLOAT",
+                "OPACITY"
+              ],
+              "$type": "float",
+              "$value": 2
+            },
+            "rounded": {
+              "$codeSyntax": {
+                "WEB": "rounded"
+              },
+              "$scopes": [
+                "CORNER_RADIUS",
+                "STROKE_FLOAT",
+                "EFFECT_FLOAT",
+                "OPACITY"
+              ],
+              "$type": "float",
+              "$value": 4
+            },
+            "rounded-md": {
+              "$codeSyntax": {
+                "WEB": "rounded-md"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 6
+            },
+            "rounded-lg": {
+              "$codeSyntax": {
+                "WEB": "rounded-lg"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 8
+            },
+            "rounded-xl": {
+              "$codeSyntax": {
+                "WEB": "rounded-xl"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 12
+            },
+            "rounded-2xl": {
+              "$codeSyntax": {
+                "WEB": "rounded-2xl"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 16
+            },
+            "rounded-3xl": {
+              "$codeSyntax": {
+                "WEB": "rounded-3xl"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 24
+            },
+            "rounded-full": {
+              "$codeSyntax": {
+                "WEB": "rounded-full"
+              },
+              "$scopes": ["CORNER_RADIUS"],
+              "$type": "float",
+              "$value": 9999
+            }
+          },
+          "gap": {
+            "gap-0": {
+              "$codeSyntax": {
+                "WEB": "gap-0"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 0
+            },
+            "gap-px": {
+              "$codeSyntax": {
+                "WEB": "gap-px"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 1
+            },
+            "gap-0,5": {
+              "$codeSyntax": {
+                "WEB": "gap-0.5"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 2
+            },
+            "gap-1": {
+              "$codeSyntax": {
+                "WEB": "gap-1"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 4
+            },
+            "gap-1,5": {
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 6
+            },
+            "gap-2": {
+              "$codeSyntax": {
+                "WEB": "gap-2"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 8
+            },
+            "gap-3": {
+              "$codeSyntax": {
+                "WEB": "gap-3"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 12
+            },
+            "gap-4": {
+              "$codeSyntax": {
+                "WEB": "gap-4"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 16
+            },
+            "gap-5": {
+              "$codeSyntax": {
+                "WEB": "gap-5"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 20
+            },
+            "gap-6": {
+              "$codeSyntax": {
+                "WEB": "gap-6"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 24
+            },
+            "gap-7": {
+              "$codeSyntax": {
+                "WEB": "gap-7"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 28
+            },
+            "gap-8": {
+              "$codeSyntax": {
+                "WEB": "gap-8"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 32
+            },
+            "gap-9": {
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 36
+            },
+            "gap-10": {
+              "$codeSyntax": {
+                "WEB": "gap-10"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 40
+            },
+            "gap-11": {
+              "$codeSyntax": {
+                "WEB": "gap-11"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 44
+            },
+            "gap-12": {
+              "$codeSyntax": {
+                "WEB": "gap-12"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 48
+            },
+            "gap-14": {
+              "$codeSyntax": {
+                "WEB": "gap-14"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 56
+            },
+            "gap-16": {
+              "$codeSyntax": {
+                "WEB": "gap-16"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 64
+            },
+            "gap-18": {
+              "$codeSyntax": {
+                "WEB": "gap-18"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 72
+            },
+            "gap-20": {
+              "$codeSyntax": {
+                "WEB": "gap-20"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 80
+            },
+            "gap-24": {
+              "$codeSyntax": {
+                "WEB": "gap-24"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 96
+            },
+            "gap-28": {
+              "$codeSyntax": {
+                "WEB": "gap-28"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 112
+            },
+            "gap-32": {
+              "$codeSyntax": {
+                "WEB": "gap-32"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 128
+            },
+            "gap-64": {
+              "$codeSyntax": {
+                "WEB": "gap-64"
+              },
+              "$scopes": ["GAP"],
+              "$description": "Controlling gutters between grid and flexbox items",
+              "$type": "float",
+              "$value": 256
+            }
+          },
+          "padding": {
+            "p-0": {
+              "$codeSyntax": {
+                "WEB": "p-0"
+              },
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "float",
+              "$value": 0
+            }
+          },
+          "opacity": {
+            "opacity-0": {
+              "$codeSyntax": {
+                "WEB": "opacity-0"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 0
+            },
+            "opacity-5": {
+              "$codeSyntax": {
+                "WEB": "opacity-5"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 5
+            },
+            "opacity-10": {
+              "$codeSyntax": {
+                "WEB": "opacity-10"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 10
+            },
+            "opacity-20": {
+              "$codeSyntax": {
+                "WEB": "opacity-20"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 20
+            },
+            "opacity-25": {
+              "$codeSyntax": {
+                "WEB": "opacity-25"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 25
+            },
+            "opacity-30": {
+              "$codeSyntax": {
+                "WEB": "opacity-30"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 30
+            },
+            "opacity-40": {
+              "$codeSyntax": {
+                "WEB": "opacity-40"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 40
+            },
+            "opacity-50": {
+              "$codeSyntax": {
+                "WEB": "opacity-50"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 50
+            },
+            "opacity-60": {
+              "$codeSyntax": {
+                "WEB": "opacity-60"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 60
+            },
+            "opacity-70": {
+              "$codeSyntax": {
+                "WEB": "opacity-70"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 70
+            },
+            "opacity-80": {
+              "$codeSyntax": {
+                "WEB": "opacity-80"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 80
+            },
+            "opacity-90": {
+              "$codeSyntax": {
+                "WEB": "opacity-90"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 90
+            },
+            "opacity-95": {
+              "$codeSyntax": {
+                "WEB": "opacity-95"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 95
+            },
+            "opacity-100": {
+              "$codeSyntax": {
+                "WEB": "opacity-100"
+              },
+              "$scopes": ["OPACITY"],
+              "$description": "Controlling element opacity",
+              "$type": "float",
+              "$value": 100
+            }
+          },
+          "max-w": {
+            "max-w-xs": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "float",
+              "$value": 320
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "Typography": {
+      "modes": {
+        "LTR": {
+          "font-family": {
+            "font-sans": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "Geist"
+            },
+            "font-serif": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "Georgia"
+            },
+            "font-mono": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "SF Mono"
+            }
+          },
+          "font-size": {
+            "text-xs": {
+              "$codeSyntax": {
+                "WEB": "text-xs"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 12
+            },
+            "text-sm": {
+              "$codeSyntax": {
+                "WEB": "text-sm"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 14
+            },
+            "text-base": {
+              "$codeSyntax": {
+                "WEB": "text-base"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 16
+            },
+            "text-lg": {
+              "$codeSyntax": {
+                "WEB": "text-lg"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 18
+            },
+            "text-xl": {
+              "$codeSyntax": {
+                "WEB": "text-xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 20
+            },
+            "text-2xl": {
+              "$codeSyntax": {
+                "WEB": "text-2xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 24
+            },
+            "text-3xl": {
+              "$codeSyntax": {
+                "WEB": "text-3xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 30
+            },
+            "text-4xl": {
+              "$codeSyntax": {
+                "WEB": "text-4xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 36
+            },
+            "text-5xl": {
+              "$codeSyntax": {
+                "WEB": "text-5xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 48
+            },
+            "text-6xl": {
+              "$codeSyntax": {
+                "WEB": "text-6xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 60
+            },
+            "text-7xl": {
+              "$codeSyntax": {
+                "WEB": "text-7xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 72
+            },
+            "text-8xl": {
+              "$codeSyntax": {
+                "WEB": "text-8xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 96
+            },
+            "text-9xl": {
+              "$codeSyntax": {
+                "WEB": "text-9xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 128
+            }
+          },
+          "line-height": {
+            "leading-3": {
+              "$codeSyntax": {
+                "WEB": "leading-3"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 12
+            },
+            "leading-4": {
+              "$codeSyntax": {
+                "WEB": "leading-4"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 16
+            },
+            "leading-5": {
+              "$codeSyntax": {
+                "WEB": "leading-5"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 20
+            },
+            "leading-6": {
+              "$codeSyntax": {
+                "WEB": "leading-6"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 24
+            },
+            "leading-7": {
+              "$codeSyntax": {
+                "WEB": "leading-7"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 28
+            },
+            "leading-8": {
+              "$codeSyntax": {
+                "WEB": "leading-8"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 32
+            },
+            "leading-9": {
+              "$codeSyntax": {
+                "WEB": "leading-9"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 36
+            },
+            "leading-10": {
+              "$codeSyntax": {
+                "WEB": "leading-10"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 40
+            }
+          },
+          "font-weight": {
+            "font-thin": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 100
+            },
+            "font-extralight": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 200
+            },
+            "font-light": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 300
+            },
+            "font-normal": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 400
+            },
+            "font-medium": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 500
+            },
+            "font-semibold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 600
+            },
+            "font-bold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 700
+            },
+            "font-extrabold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 800
+            },
+            "font-black": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 900
+            }
+          }
+        },
+        "RTL": {
+          "font-family": {
+            "font-sans": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "IRANYekanXFaNum"
+            },
+            "font-serif": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "Georgia"
+            },
+            "font-mono": {
+              "$scopes": ["ALL_SCOPES"],
+              "$type": "string",
+              "$value": "SF Mono"
+            }
+          },
+          "font-size": {
+            "text-xs": {
+              "$codeSyntax": {
+                "WEB": "text-xs"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 12
+            },
+            "text-sm": {
+              "$codeSyntax": {
+                "WEB": "text-sm"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 14
+            },
+            "text-base": {
+              "$codeSyntax": {
+                "WEB": "text-base"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 16
+            },
+            "text-lg": {
+              "$codeSyntax": {
+                "WEB": "text-lg"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 18
+            },
+            "text-xl": {
+              "$codeSyntax": {
+                "WEB": "text-xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 20
+            },
+            "text-2xl": {
+              "$codeSyntax": {
+                "WEB": "text-2xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 24
+            },
+            "text-3xl": {
+              "$codeSyntax": {
+                "WEB": "text-3xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 30
+            },
+            "text-4xl": {
+              "$codeSyntax": {
+                "WEB": "text-4xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 36
+            },
+            "text-5xl": {
+              "$codeSyntax": {
+                "WEB": "text-5xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 48
+            },
+            "text-6xl": {
+              "$codeSyntax": {
+                "WEB": "text-6xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 60
+            },
+            "text-7xl": {
+              "$codeSyntax": {
+                "WEB": "text-7xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 72
+            },
+            "text-8xl": {
+              "$codeSyntax": {
+                "WEB": "text-8xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 96
+            },
+            "text-9xl": {
+              "$codeSyntax": {
+                "WEB": "text-9xl"
+              },
+              "$scopes": ["FONT_SIZE"],
+              "$type": "float",
+              "$value": 128
+            }
+          },
+          "line-height": {
+            "leading-3": {
+              "$codeSyntax": {
+                "WEB": "leading-3"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 12
+            },
+            "leading-4": {
+              "$codeSyntax": {
+                "WEB": "leading-4"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 16
+            },
+            "leading-5": {
+              "$codeSyntax": {
+                "WEB": "leading-5"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 20
+            },
+            "leading-6": {
+              "$codeSyntax": {
+                "WEB": "leading-6"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 24
+            },
+            "leading-7": {
+              "$codeSyntax": {
+                "WEB": "leading-7"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 28
+            },
+            "leading-8": {
+              "$codeSyntax": {
+                "WEB": "leading-8"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 32
+            },
+            "leading-9": {
+              "$codeSyntax": {
+                "WEB": "leading-9"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 36
+            },
+            "leading-10": {
+              "$codeSyntax": {
+                "WEB": "leading-10"
+              },
+              "$scopes": ["LINE_HEIGHT"],
+              "$type": "float",
+              "$value": 40
+            }
+          },
+          "font-weight": {
+            "font-thin": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 100
+            },
+            "font-extralight": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 200
+            },
+            "font-light": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 300
+            },
+            "font-normal": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 400
+            },
+            "font-medium": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 500
+            },
+            "font-semibold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 600
+            },
+            "font-bold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 700
+            },
+            "font-extrabold": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 800
+            },
+            "font-black": {
+              "$scopes": ["FONT_WEIGHT"],
+              "$type": "float",
+              "$value": 900
+            }
+          }
+        }
+      }
+    }
+  }
+]

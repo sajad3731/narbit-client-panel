@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Narbit developer console — see scripts/cli/narbit.sh or run ./narbit --help
+exec bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/scripts/cli/narbit.sh" "$@"

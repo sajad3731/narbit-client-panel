@@ -1,0 +1,20 @@
+{
+  "title": "Projects",
+  "create": "Create Project",
+  "edit": "Edit Project",
+  "delete": "Delete Project",
+  "status": {
+    "active": "Active",
+    "completed": "Completed",
+    "onHold": "On Hold",
+    "cancelled": "Cancelled"
+  },
+  "fields": {
+    "name": "Project Name",
+    "description": "Description",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "members": "Team Members",
+    "priority": "Priority"
+  }
+}

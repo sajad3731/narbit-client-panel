@@ -1,0 +1,33 @@
+{
+  "name": "@narbit/liveness-core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "./vendor/alpha-liveness-sdk/**/*.js"
+  ],
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src",
+    "vendor"
+  ],
+  "scripts": {
+    "build": "tsc --noEmit -p tsconfig.json",
+    "type-check": "tsc --noEmit -p tsconfig.json",
+    "dev": "tsc --noEmit -p tsconfig.json --watch",
+    "lint": "eslint . --max-warnings=0"
+  },
+  "devDependencies": {
+    "@narbit/eslint-config": "workspace:*",
+    "eslint": "^9.0.0",
+    "typescript": "^5.3.3"
+  }
+}

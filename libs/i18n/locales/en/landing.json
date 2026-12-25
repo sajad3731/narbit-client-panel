@@ -1,0 +1,411 @@
+{
+  "general": {
+    "usdt": "USDT",
+    "tmn": "TMN",
+    "days": "days",
+    "faq": "FAQ",
+    "buy": "Buy",
+    "sell": "Sell"
+  },
+  "hero": {
+    "title": "Narbit Digital Currency Exchange",
+    "description": "Simple and instant digital currency trading platform",
+    "cta": "Start Trading!"
+  },
+  "features": {
+    "title": "Why Choose Narbit?",
+    "subtitle": "Discover the features that make us stand out",
+    "items": {
+      "fast": {
+        "title": "Lightning Fast",
+        "description": "Optimized for speed and performance"
+      },
+      "secure": {
+        "title": "Secure & Reliable",
+        "description": "Enterprise-grade security for your data"
+      },
+      "scalable": {
+        "title": "Scalable Solution",
+        "description": "Grows with your business needs"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Round-the-clock assistance whenever you need"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trusted by businesses worldwide"
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that's right for you",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "description": "Perfect for small teams"
+      },
+      "pro": {
+        "name": "Professional",
+        "description": "For growing businesses"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "description": "Custom solutions for large organizations"
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Join thousands of satisfied customers",
+    "button": "Start Free Trial"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions"
+  },
+  "whyNarbit": {
+    "title": "Why Narbit?",
+    "actionButton": "Learn More",
+    "items": {
+      "feature1": {
+        "title": "Fast and Easy Verification",
+        "description": "Sign up and verify in less than a minute",
+        "image": "/assets/images/home/why-narbit/kyc.webp"
+      },
+      "feature2": {
+        "title": "Easy and Quick Access to Panel",
+        "description": "Quick and easy access to buy and sell cryptocurrencies",
+        "image": "/assets/images/home/why-narbit/simple-trade.webp"
+      },
+      "feature3": {
+        "title": "Instant and Simple Trading",
+        "description": "Easy, fast and accurate trading of various cryptocurrencies.",
+        "image": "/assets/images/home/why-narbit/trade.webp"
+      },
+      "feature4": {
+        "title": "Asset Management",
+        "description": "Secure storage and professional management of digital assets",
+        "image": "/assets/images/home/why-narbit/wallet.webp"
+      }
+    }
+  },
+  "startTrade": {
+    "title": "Simple and Instant Digital Currency Trading",
+    "primary": "Start Trading!"
+  },
+  "guideline": {
+    "title": "Guide to Entering the World of Cryptocurrencies",
+    "button": "Sign Up and Start Trading!",
+    "items": {
+      "item1": {
+        "title": "Registration and Verification",
+        "description": "Easily create an account on Narbit with a phone number and password."
+      },
+      "item2": {
+        "title": "Deposit Funds",
+        "description": "Easily increase your account balance on the Narbit website or application."
+      },
+      "item3": {
+        "title": "Start Trading",
+        "description": "Easy buying and selling with just a few simple clicks!"
+      }
+    }
+  },
+  "aboutNarbit": {
+    "title": "What is Narbit Exchange?",
+    "content": "Narbit is a leading cryptocurrency exchange platform that provides secure, fast, and reliable trading services for digital assets. Our platform offers advanced trading tools, real-time market data, and comprehensive security features to ensure a seamless trading experience. With support for multiple cryptocurrencies and user-friendly interfaces, Narbit makes it easy for both beginners and experienced traders to buy, sell, and manage their digital assets. We are committed to providing transparent pricing, 24/7 customer support, and continuous platform improvements to meet the evolving needs of our users. Join thousands of satisfied customers who trust Narbit for their cryptocurrency trading needs.",
+    "showMore": "Show More",
+    "showLess": "Show Less"
+  },
+  "cryptocurrencies": {
+    "title": "Cryptocurrencies",
+    "viewAll": "View All",
+    "tabs": {
+      "sortBy": {
+        "volume": "Highest Volume",
+        "profit": "Highest Profit",
+        "loss": "Highest Loss"
+      },
+      "currency": {
+        "tether": "Tether",
+        "toman": "Toman"
+      }
+    },
+    "table": {
+      "columns": {
+        "crypto": "Cryptocurrency",
+        "price": "Price",
+        "change24h": "24h Change",
+        "action": ""
+      },
+      "actionButton": "Buy & Sell"
+    },
+    "names": {
+      "bitcoin": "Bitcoin",
+      "ethereum": "Ethereum",
+      "tether": "Tether",
+      "binanceCoin": "Binance Coin"
+    },
+    "currencies": {
+      "usdt": "USDT",
+      "tether": "Tether",
+      "irt": "TMN",
+      "toman": "Toman"
+    }
+  },
+  "shortFeatures": {
+    "items": {
+      "fast": {
+        "title": "Lightning Fast"
+      },
+      "secure": {
+        "title": "Secure & Reliable"
+      },
+      "scalable": {
+        "title": "Scalable Solution"
+      },
+      "support": {
+        "title": "24/7 Support"
+      }
+    }
+  },
+  "accessibility": {
+    "support": "Support",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
+    "close": "Close",
+    "openMenu": "Open menu"
+  },
+  "theme": {
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode"
+  },
+  "alt": {
+    "narbitLogo": "Narbit",
+    "heroBackground": "Hero Background"
+  },
+  "marketsHeroSection": {
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Markets"
+    },
+    "title": "Instant cryptocurrency prices",
+    "description": ""
+  },
+  "coinHeroSection": {
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Markets"
+    },
+    "title": "Buying and Selling",
+    "description": "",
+    "lastPrice": "Latest price of {{coinName}}",
+    "refreshTime": "Updates every 30 seconds"
+  },
+  "marketCoinList": {
+    "title": "List of all currencies",
+    "filters": {
+      "item1": "Market Cap",
+      "item2": "Price"
+    },
+    "categories": {
+      "item1": "All",
+      "item2": "Stablecoin",
+      "item3": "Layer 1",
+      "item4": "DeFi",
+      "item5": "PoW"
+    },
+    "tableHeader": {
+      "item1": "Cryptocurrency",
+      "item2": "Price & changes(USDT)",
+      "item3": "Price & changes(TMN)"
+    },
+    "tableHeaderMobile": {
+      "item1": "Cryptocurrency",
+      "item2": "Price changes(24h)"
+    },
+    "tradeButton": "Trade"
+  },
+  "marketsPopularCoinSection": {
+    "title": "Popular Currencies"
+  },
+  "maretBlogsSection": {
+    "title": "Getting Started Guide",
+    "allButton": "All Articles"
+  },
+  "marketsCategoryHeroSection": {
+    "stablecoin": {
+      "breadcrumb": {
+        "item1": "Home",
+        "item2": "Markets",
+        "item3": "stablecoin"
+      },
+      "title": "stablecoin",
+      "description": "",
+      "button": "Start the trade!"
+    },
+    "layer1": {
+      "breadcrumb": {
+        "item1": "Home",
+        "item2": "Markets",
+        "item3": "layer1"
+      },
+      "title": "layer1",
+      "description": "",
+      "button": "Start the trade!"
+    },
+    "defi": {
+      "breadcrumb": {
+        "item1": "Home",
+        "item2": "Markets",
+        "item3": "defi"
+      },
+      "title": "defi",
+      "description": "",
+      "button": "Start the trade!"
+    },
+    "pow": {
+      "breadcrumb": {
+        "item1": "Home",
+        "item2": "Markets",
+        "item3": "pow"
+      },
+      "title": "PoW",
+      "description": "",
+      "button": "Start the trade!"
+    }
+  },
+  "applicationHeroSection": {
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Application"
+    },
+    "title": "Narbit cryptocurrency buying app",
+    "description": "Narbit cryptocurrency purchasing application, a platform for simple and secure access to the world of cryptocurrencies",
+    "downloadListTitle": "Download from",
+    "downloadList": {
+      "bazar": "CafeBazar",
+      "googlePlay": "Google Play",
+      "directLink": "Direct Link",
+      "pwa": "Web Application"
+    },
+    "ctaButton": "Download Narbit"
+  },
+  "applicationWhyNarbitSection": {
+    "title": "Features of the Narbit application"
+  },
+  "heroAppSection": {
+    "title": "Narbit cryptocurrency buying app",
+    "description": "Narbit cryptocurrency purchasing application, a platform for simple and secure access to the world of cryptocurrencies",
+    "downloadListTitle": "Download from",
+    "downloadList": {
+      "bazar": "CafeBazar",
+      "googlePlay": "Google Play",
+      "directLink": "Direct Link",
+      "pwa": "Web Application"
+    }
+  },
+  "marketsMetadata": {
+    "title": "",
+    "description": "",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Markets"
+    }
+  },
+  "applicationMetadata": {
+    "title": "",
+    "description": "",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Application"
+    }
+  },
+  "aboutMetadata": {
+    "title": "",
+    "description": "",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "About us"
+    }
+  },
+  "businessPartnershipMetadata": {
+    "title": "Business Partnership & Corporate Accounts | Narbit Exchange",
+    "description": "A financial solution for your organization: large-scale trading and treasury management at the lowest fees. Request a corporate account at Narbit Exchange.",
+    "breadcrumb": {
+      "item1": "Narbit Exchange",
+      "item2": "Business partnership"
+    }
+  },
+  "termsOfUseMetadata": {
+    "title": "",
+    "description": "",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Terms of use"
+    }
+  },
+  "withdrawalTimesMetadata": {
+    "title": "IRT Withdrawal Times at Narbit | PAYA Settlement Cycles",
+    "description": "Withdrawals to Bank Saderat accounts arrive instantly; other banks are paid in the next PAYA cycle. See the weekly PAYA cycle times and when funds usually reach your account.",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Withdrawal times"
+    }
+  },
+  "cryptoFeesMetadata": {
+    "title": "Crypto Deposit & Withdrawal Fees at Narbit | Minimums and Limits",
+    "description": "Withdrawal fees, minimum deposit and withdrawal amounts and required confirmations per network for every coin on Narbit, plus limits by verification level.",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Crypto fees"
+    }
+  },
+  "marketsSimpleTrade": {
+    "payment": "Payment",
+    "receive": "Receive",
+    "priceLabel": "Approximate Price",
+    "buyButton": "Easy Purchase",
+    "sellButton": "Easy Sell",
+    "footerText": "Easy transaction fees on Narbit are always zero.",
+    "paymentCurrency": "Payment Currency",
+    "receivedCurrency": "Received Currency"
+  },
+  "marketAboutSection": {
+    "title": "",
+    "description": ""
+  },
+  "marketHeroComponent": {
+    "button": "Start the trade!"
+  },
+  "marketsCoinBuyGudieSection": {
+    "title": "",
+    "subttitle": "",
+    "steps": {
+      "item1": "",
+      "item2": "",
+      "item3": ""
+    },
+    "title2": "",
+    "description": ""
+  },
+  "marketsSimilarCoins": {
+    "title": "Similar Coins"
+  },
+  "coinPageMetaData": {
+    "title": "Narbit | {{coinName}} ({{coinCode}})",
+    "description": "Narbit | {{coinName}} ({{coinCode}})"
+  },
+  "contactMetadata": {
+    "title": "contact us",
+    "description": "",
+    "breadcrumb": {
+      "item1": "Home",
+      "item2": "Contact"
+    }
+  }
+}

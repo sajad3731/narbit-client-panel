@@ -1,0 +1,39 @@
+{
+  "title": "ثبت نام",
+  "subtitle": "در صرافی ناربیت ثبت نام کنید",
+  "phoneNumber": "شماره موبایل",
+  "phoneNumberPlaceholder": "09xxxxxxxx",
+  "phoneNumberError": "لطفا شماره همراه را به صورت صحیح وارد کنید.",
+  "password": "رمز عبور",
+  "passwordPlaceholder": "رمز عبور خود را اینجا وارد کنید.",
+  "passwordRequirements": {
+    "minLength": "حداقل 8 کاراکتر",
+    "hasUpperLower": "حاوی حداقل یک عدد و حروف کوچک و بزرگ انگلیسی",
+    "hasSpecial": "حداقل یک کاراکتر ویژه (مثلا: !@#$%؟&*)"
+  },
+  "referralCode": {
+    "title": "کد دعوت دارید؟ (اختیاری)",
+    "placeholder": "کد معرف را وارد کنید",
+    "invalid": "کد معرف معتبر نیست.",
+    "invalidFormat": "کد معرف معتبر نیست.",
+    "notFound": "کد معرف صحیح نیست"
+  },
+  "terms": {
+    "accept": "تعهدنامه را خوانده‌ام و متوجه شده‌ام و قبول دارم.",
+    "link": "قوانین و مقررات"
+  },
+  "submit": "ثبت نام",
+  "submitting": "در حال ثبت نام...",
+  "alreadyRegistered": "کاربر گرامی شما قبلا در صرافی ناربیت ثبت نام کرده اید لطفا از طریق لینک زیر وارد شوید.",
+  "loginLink": "ورود",
+  "otpError": "کد تایید وارد شده اشتباه است.",
+  "otpExpired": "کد وارد شده منقضی شده است.",
+  "otpTitle": "کد تأیید را وارد کنید",
+  "otpDescription": "کد ۶ رقمی ارسال شده به",
+  "otpExpiresIn": "کد در",
+  "resendOtp": "ارسال مجدد کد",
+  "resendingOtp": "در حال ارسال...",
+  "resendIn": "ارسال مجدد در",
+  "editPhoneNumber": "ویرایش شماره موبایل",
+  "welcome": "خوش آمدید"
+}

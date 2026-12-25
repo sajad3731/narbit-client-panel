@@ -1,0 +1,53 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": [
+    "**/.env.*local",
+    "pnpm-lock.yaml",
+    "package.json",
+    ".npmrc"
+  ],
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**"]
+    },
+    "panel#build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "public/sw.js"],
+      "env": ["NEXT_PUBLIC_APP_VERSION", "NEXT_PUBLIC_ENABLE_SW"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {
+      "outputs": []
+    },
+    "type-check": {
+      "dependsOn": ["^build"]
+    },
+    "@narbit/mobile#start": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["^build"]
+    },
+    "@narbit/mobile#ios": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["^build"]
+    },
+    "@narbit/mobile#android": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["^build"]
+    },
+    "@narbit/mobile#build:ios": {
+      "dependsOn": ["^build"],
+      "outputs": ["ios/build/**"]
+    },
+    "@narbit/mobile#build:android": {
+      "dependsOn": ["^build"],
+      "outputs": ["android/app/build/**"]
+    }
+  }
+}

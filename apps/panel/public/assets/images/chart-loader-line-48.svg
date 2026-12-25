@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" role="img" aria-label="Loading chart">
+  <line x1="3" y1="44" x2="45" y2="44" stroke="#FF5C00" stroke-opacity=".25" stroke-width="1.5" stroke-linecap="round"/>
+
+  <path d="M4 36 L13 28 L21 32 L30 18 L38 22 L44 10 L44 44 L4 44 Z" fill="#FF5C00" fill-opacity=".14">
+    <animate attributeName="fill-opacity" dur="1.8s" repeatCount="indefinite"
+      values="0;0;.14;.14;0" keyTimes="0;.45;.65;.85;1"/>
+  </path>
+
+  <path d="M4 36 L13 28 L21 32 L30 18 L38 22 L44 10" stroke="#FF5C00" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" dur="1.8s" repeatCount="indefinite"
+      values="60;0;0;0" keyTimes="0;.6;.85;1"
+      calcMode="spline" keySplines=".45 0 .55 1;0 0 1 1;0 0 1 1"/>
+    <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite"
+      values="1;1;1;0" keyTimes="0;.6;.85;1"/>
+  </path>
+
+  <circle cx="44" cy="10" r="3" fill="#FF5C00">
+    <animate attributeName="r" dur="1.8s" repeatCount="indefinite"
+      values="1.2;1.2;3;3" keyTimes="0;.55;.68;1"/>
+    <animate attributeName="opacity" dur="1.8s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;.55;.68;.85;1"/>
+  </circle>
+</svg>

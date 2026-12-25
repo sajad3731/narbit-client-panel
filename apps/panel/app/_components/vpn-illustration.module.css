@@ -1,0 +1,132 @@
+/*
+ * Ambient motion for <VpnIllustration />: entrance, the turning globe, the
+ * orbit's drifting dust, twinkles. The traffic itself (packets, VPN spinner,
+ * arrival pings) is SMIL inside the component, on its own synced clock.
+ * Colours live in the component's Tailwind classes; this file only moves
+ * things.
+ *
+ * Every base rule is the finished frame, and the keyframes animate *from* the
+ * start state, so `prefers-reduced-motion` only has to switch animations off
+ * to leave a complete still picture.
+ */
+
+.root {
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --sine: cubic-bezier(0.37, 0, 0.63, 1);
+}
+
+/* ---- Entrance (plays each time the sheet opens) ---- */
+
+.pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop 560ms var(--spring) var(--delay, 0ms) backwards;
+}
+
+.fadeIn {
+  animation: vpnfadein 700ms ease-out var(--delay, 0ms) backwards;
+}
+
+/* Draws the orbit in through its mask. */
+.draw {
+  stroke-dasharray: 100 100;
+  stroke-dashoffset: 0;
+  animation: draw 1300ms cubic-bezier(0.65, 0, 0.35, 1) 250ms backwards;
+}
+
+/* ---- Loop ---- */
+
+/* Front-hemisphere meridians sweep left limb → right limb; staggered by a
+   quarter so the globe reads as turning. Reduced motion keeps `--s`. */
+.meridian {
+  transform-box: view-box;
+  transform-origin: 160px 90px;
+  transform: scaleX(var(--s, 0));
+  animation: meridian 9s var(--sine) var(--delay, 0s) infinite;
+}
+
+/* Dust on the orbit creeps along it, slower than any packet. */
+.drift {
+  animation: drift 6s linear infinite;
+}
+
+.halo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: halo 2.4s var(--sine) infinite alternate;
+}
+
+.twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 2.8s var(--sine) var(--delay, 0s) infinite;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes vpnfadein {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+}
+
+@keyframes meridian {
+  0% {
+    opacity: 0;
+    transform: scaleX(-1);
+  }
+  18%,
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes drift {
+  to {
+    stroke-dashoffset: -18.1;
+  }
+}
+
+@keyframes halo {
+  from {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 0.8;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .root * {
+    animation: none !important;
+  }
+}

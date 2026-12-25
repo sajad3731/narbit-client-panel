@@ -1,0 +1,35 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/lib/utils": ["../../libs/uikit/src/lib/utils"],
+      "@/*": ["./*"],
+      "@narbit/uikit": ["../../libs/uikit/src/index.ts"],
+      "@narbit/uikit/*": ["../../libs/uikit/src/*"],
+      "@narbit/data": ["../../libs/data/src/index.ts"],
+      "@narbit/data/model": ["../../libs/data/src/model.ts"],
+      "@narbit/data/fetchers": ["../../libs/data/src/fetchers.ts"],
+      "@narbit/data/hooks": ["../../libs/data/src/hooks.ts"],
+      "@narbit/data/*": ["../../libs/data/src/*"],
+      "@narbit/utils": ["../../libs/utils/src"],
+      "@narbit/i18n": ["../../libs/i18n/src"],
+      "@narbit/i18n/locales/*": ["../../libs/i18n/locales/*"],
+      "@narbit/i18n/*": ["../../libs/i18n/src/*"],
+      "@narbit/liveness-core": ["../../libs/liveness-core/src"],
+      "@narbit/liveness-core/*": ["../../libs/liveness-core/src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../../libs/data/src/index.ts"
+  ],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,29 @@
+/* Gift code ticket — see revealed-codes.tsx.
+   One small motion, transform and opacity only: sparkles that twinkle. They
+   rest under prefers-reduced-motion. */
+
+/* A four-point star looks the same every quarter turn, so the loop is seamless. */
+@keyframes gct-twinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.55) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1) rotate(45deg);
+  }
+}
+
+.gct-sparkle {
+  transform-origin: center;
+  animation: gct-twinkle 2.8s ease-in-out infinite;
+  animation-delay: var(--gct-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gct-sparkle {
+    animation: none;
+    opacity: 0.8;
+  }
+}

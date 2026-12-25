@@ -1,0 +1,173 @@
+/* Dashboard gift card teaser — see GiftCardWidget.tsx.
+   A fanned deck of brand cards: it deals in once, shuffles on a slow loop and
+   spreads while the tile is hovered or focused. Each card's pose comes from
+   its `data-slot` (0 front … 2 back, 3 queued, 4 leaving). Transform and
+   opacity only; everything rests under prefers-reduced-motion. */
+
+.gcw {
+  --gcw-w: 60px;
+  --gcw-step: 16px;
+  --gcw-h: 48px;
+  --gcw-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --gcw-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (min-width: 1024px) {
+  .gcw {
+    --gcw-w: 88px;
+    --gcw-step: 24px;
+    --gcw-h: 60px;
+  }
+}
+
+/* Light behind the deck, tinted by the front card. */
+.gcw-glow {
+  position: absolute;
+  inset-inline-start: -28px;
+  bottom: -72px;
+  width: 168px;
+  height: 168px;
+  border-radius: 9999px;
+  filter: blur(44px);
+  opacity: 0.16;
+  pointer-events: none;
+  transition:
+    background-color 700ms ease,
+    opacity 300ms ease,
+    transform 500ms var(--gcw-out);
+}
+.gcw[data-active="true"] .gcw-glow {
+  opacity: 0.36;
+  transform: scale(1.12);
+}
+
+.gcw-fan {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(var(--gcw-w) + var(--gcw-step) * 2);
+  height: var(--gcw-h);
+  pointer-events: none;
+}
+
+.gcw-card {
+  position: absolute;
+  left: 0;
+  top: calc((var(--gcw-h) - var(--gcw-w) / 1.6) / 2);
+  width: var(--gcw-w);
+  transform-origin: 50% 130%;
+  transform: translate3d(var(--x, 0px), var(--y, 0px), 0) rotate(var(--r, 0deg))
+    scale(var(--s, 1));
+  opacity: var(--o, 1);
+  z-index: var(--z, 0);
+  /* The stacking order flips once the leaving card has faded, so it never
+     pops behind the deck while still visible. */
+  transition:
+    transform 560ms var(--gcw-out),
+    opacity 260ms ease,
+    z-index 0s linear 200ms;
+}
+
+.gcw-card[data-slot="0"] {
+  --x: 0px;
+  --y: 1px;
+  --r: -6deg;
+  --z: 3;
+}
+.gcw-card[data-slot="1"] {
+  --x: var(--gcw-step);
+  --y: -1px;
+  --r: 2deg;
+  --s: 0.96;
+  --z: 2;
+}
+.gcw-card[data-slot="2"] {
+  --x: calc(var(--gcw-step) * 2);
+  --y: 1px;
+  --r: 10deg;
+  --s: 0.92;
+  --z: 1;
+}
+/* Queued behind the deck, out of sight. */
+.gcw-card[data-slot="3"] {
+  --x: calc(var(--gcw-step) * 2.6);
+  --r: 16deg;
+  --s: 0.86;
+  --o: 0;
+}
+/* Just left the front: lifted off the top. */
+.gcw-card[data-slot="4"] {
+  --x: -4px;
+  --y: -18px;
+  --r: -14deg;
+  --o: 0;
+}
+
+/* Hover / focus: the fan opens and the front card comes forward. */
+.gcw[data-active="true"] .gcw-card {
+  transition:
+    transform 420ms var(--gcw-spring),
+    opacity 260ms ease,
+    z-index 0s linear 200ms;
+}
+.gcw[data-active="true"] .gcw-card[data-slot="0"] {
+  --x: -3px;
+  --y: -3px;
+  --r: -10deg;
+  --s: 1.05;
+}
+.gcw[data-active="true"] .gcw-card[data-slot="1"] {
+  --y: -4px;
+  --r: 1deg;
+  --s: 0.98;
+}
+.gcw[data-active="true"] .gcw-card[data-slot="2"] {
+  --x: calc(var(--gcw-step) * 2 + 4px);
+  --y: -1px;
+  --r: 14deg;
+  --s: 0.94;
+}
+
+/* Deal-in on mount, back card first. Lives on an inner element so it never
+   fights the slot transform. */
+.gcw-deal {
+  animation: gcw-deal 560ms var(--gcw-out) both;
+  animation-delay: var(--deal, 0ms);
+}
+@keyframes gcw-deal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) rotate(-10deg) scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The mini faces: tighter corners, no caption (unreadable at this width). */
+.gcw-card .gcv {
+  border-radius: 8px;
+}
+.gcw-card .gcv-caption {
+  display: none;
+}
+/* A glint crosses each card as it lands in front. */
+.gcw-card[data-slot="0"] .gcv::after {
+  animation: gcv-sheen 900ms ease 320ms both;
+}
+.gcw[data-active="true"] .gcw-card[data-slot="0"] .gcv {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.22) inset,
+    0 0 0 1px rgba(0, 0, 0, 0.06),
+    0 16px 26px -14px var(--gcv-glow, rgba(0, 0, 0, 0.6));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gcw-glow,
+  .gcw-card,
+  .gcw[data-active="true"] .gcw-card {
+    transition: none;
+  }
+  .gcw-deal {
+    animation: none;
+  }
+}

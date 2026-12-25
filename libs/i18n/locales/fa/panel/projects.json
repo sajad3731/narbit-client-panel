@@ -1,0 +1,20 @@
+{
+  "title": "پروژه‌ها",
+  "create": "ایجاد پروژه",
+  "edit": "ویرایش پروژه",
+  "delete": "حذف پروژه",
+  "status": {
+    "active": "فعال",
+    "completed": "تکمیل‌شده",
+    "onHold": "متوقف",
+    "cancelled": "لغو شده"
+  },
+  "fields": {
+    "name": "نام پروژه",
+    "description": "توضیحات",
+    "startDate": "تاریخ شروع",
+    "endDate": "تاریخ پایان",
+    "members": "اعضای تیم",
+    "priority": "اولویت"
+  }
+}

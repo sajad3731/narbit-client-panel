@@ -1,0 +1,12 @@
+{
+  "title": "داشبورد",
+  "welcome": "خوش آمدید، {{name}}!",
+  "overview": "نمای کلی",
+  "recentActivity": "فعالیت‌های اخیر",
+  "stats": {
+    "totalUsers": "کل کاربران",
+    "activeProjects": "پروژه‌های فعال",
+    "pendingTasks": "وظایف در انتظار",
+    "completedTasks": "وظایف تکمیل‌شده"
+  }
+}

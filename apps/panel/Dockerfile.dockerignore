@@ -1,0 +1,27 @@
+# Used when building with: docker build -f apps/panel/Dockerfile .
+# Replaces the root .dockerignore for this Dockerfile (BuildKit).
+
+node_modules
+**/node_modules
+.next
+**/.next
+.git
+.turbo
+**/.turbo
+dist
+**/dist
+*.tsbuildinfo
+**/*.tsbuildinfo
+coverage
+**/.env*
+!**/.env.example
+*.md
+docs
+.agents
+.continue
+.cursor
+# Sibling apps not needed for the panel image
+apps/landing
+apps/mobile
+**/*.stories.*
+**/storybook-static

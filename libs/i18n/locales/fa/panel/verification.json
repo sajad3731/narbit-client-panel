@@ -1,0 +1,69 @@
+{
+  "level1": {
+    "onboarding": {
+      "title": "تأیید هویت سطح یک",
+      "description": "برای ادامه، اطلاعات زیر را تکمیل کنید."
+    },
+    "info": {
+      "title": "اطلاعات هویتی",
+      "nationalCode": "کد ملی",
+      "nationalCodePlaceholder": "کد ملی ۱۰ رقمی",
+      "birthday": "تاریخ تولد",
+      "email": "ایمیل",
+      "emailPlaceholder": "example@email.com",
+      "submit": "ثبت و ادامه",
+      "back": "بازگشت"
+    },
+    "result": {
+      "title": "در حال بررسی",
+      "successTitle": "اطلاعات با موفقیت ثبت شد",
+      "successDescription": "درخواست شما در حال بررسی است. نتیجه از طریق اعلان به شما اطلاع‌رسانی می‌شود."
+    }
+  },
+  "level2": {
+    "onboarding": {
+      "title": "تأیید هویت سطح دو",
+      "description": "برای تکمیل احراز هویت، مراحل زیر را انجام دهید."
+    },
+    "postal": {
+      "title": "اطلاعات پستی",
+      "postalCode": "کد پستی",
+      "postalCodePlaceholder": "کد پستی ۱۰ رقمی",
+      "homePhone": "تلفن ثابت",
+      "homePhonePlaceholder": "شماره تلفن منزل",
+      "addressLabel": "آدرس",
+      "addressExtra": "توضیحات تکمیلی آدرس",
+      "addressExtraPlaceholder": "توضیحات اضافی آدرس (اختیاری)",
+      "next": "مرحله بعد",
+      "back": "بازگشت"
+    },
+    "nationalCard": {
+      "title": "تصویر کارت ملی",
+      "subtitle": "نمونه تصاویر صحیح کارت ملی",
+      "uploadArea": "برای آپلود تصویر اینجا کلیک کنید یا فایل را بکشید و رها کنید",
+      "chooseAgain": "انتخاب مجدد",
+      "next": "مرحله بعد",
+      "back": "بازگشت"
+    },
+    "personalImage": {
+      "title": "تصویر شخصی",
+      "subtitle": "راهنمای تصویر",
+      "guideTitle": "راهنمای تصویر",
+      "guideText1": "لطفا متن را به صورت واضح و خوانا بنویسید.",
+      "guideText2": "بدون کلاه، عینک و با پوشش مناسب عکس بگیرید.",
+      "guideText3": "تصویر باید در نور مناسب و شفاف باشد.",
+      "guideText4": "فرمت های مجاز به صورت JPG, PNG, TIFF است.",
+      "guideText5": "حداکثر حجم فایل ارسالی 5 مگابایت است.",
+      "gotIt": "متوجه شدم",
+      "uploadArea": "برای آپلود تصویر اینجا کلیک کنید یا فایل را بکشید و رها کنید",
+      "chooseAgain": "انتخاب مجدد",
+      "submit": "ثبت و ارسال",
+      "back": "بازگشت"
+    },
+    "result": {
+      "title": "در حال بررسی",
+      "successTitle": "احراز هویت با موفقیت ثبت شد",
+      "successDescription": "مدارک شما در حال بررسی است. نتیجه از طریق اعلان به شما اطلاع‌رسانی می‌شود."
+    }
+  }
+}

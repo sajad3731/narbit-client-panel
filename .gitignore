@@ -1,0 +1,116 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+.pnpm-store
+
+# Next.js
+.next/
+out/
+build
+dist
+
+# Production
+*.log
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files (keep only *.example in git)
+.env
+.env.*
+!.env.example
+!**/.env.example
+.env*.local
+
+# Vercel
+.vercel
+
+# Turbo
+.turbo
+
+# Next.js --experimental-https certificates (mkcert)
+certificates/
+
+# Narbit dev CLI local settings and logs (./narbit)
+.narbit/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Vite
+.vite/
+vite.config.*.timestamp-*
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettiercache
+
+# Storybook
+storybook-static/
+.storybook-static/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Testing
+coverage/
+*.lcov
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# AI assistant / agent tooling — local only, never committed
+.claude/
+.continue/
+.cursor/
+.agent/
+.agents/
+.aider*
+.windsurf/
+CLAUDE.local.md
+
+# Internal docs — local only, never committed
+docs/
+
+# Generated service worker — built from apps/panel/sw/sw-template.js by
+# apps/panel/scripts/build-sw.mjs on every prebuild/predev. Committing it would
+# ship a stale version string and defeat PWA update detection.
+apps/panel/public/sw.js
+
+# stress test artefacts
+stress/results/
+stress/archive/
+
+# Stray path from a shell `~` that never expanded
+/~/

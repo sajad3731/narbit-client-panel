@@ -1,0 +1,78 @@
+/**
+ * i18n Font System
+ * 
+ * This file defines CSS variables and utilities for language-based font switching.
+ * Import this in your app's global CSS file.
+ * 
+ * Usage in Next.js:
+ * - Fonts are loaded via next/font in the layout
+ * - CSS variables are automatically set based on locale
+ * 
+ * Usage in React SPA (Vite):
+ * - Import font CSS files directly
+ * - Use the locale-* classes on <html> to switch fonts
+ */
+
+/* Base font variable - set by the font loading system */
+:root {
+  --font-inter:
+    "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --font-vazir: "Vazirmatn", "Tahoma", system-ui, sans-serif;
+  --font-family: var(--font-inter);
+}
+
+/* Locale-specific font assignments */
+html.locale-en {
+  --font-family: var(--font-inter);
+}
+
+html.locale-fa {
+  --font-family: var(--font-vazir);
+}
+
+/* Apply font family to body */
+body {
+  font-family: var(--font-family);
+}
+
+/* RTL-specific adjustments */
+[dir="rtl"] {
+  /* Persian text often needs slightly larger line-height */
+  line-height: 1.8;
+}
+
+[dir="ltr"] {
+  line-height: 1.6;
+}
+
+/* Force specific fonts for mixed content */
+.font-latin {
+  font-family: var(--font-inter) !important;
+}
+
+.font-persian {
+  font-family: var(--font-vazir) !important;
+}
+
+/* Number handling - Persian numbers vs Latin numbers */
+.numbers-latin {
+  font-feature-settings: "lnum" 1;
+  font-variant-numeric: lining-nums;
+}
+
+.numbers-persian {
+  font-feature-settings: "locl" 1;
+}
+
+/* Language-specific text rendering */
+html[lang="fa"] {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="en"] {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
